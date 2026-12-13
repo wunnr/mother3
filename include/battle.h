@@ -288,7 +288,7 @@ public:
     virtual Sequencer* battle_238();
 
     bool setBattleResult(s32, bool force);
-    void sub_0805DC1C();
+    void updateEncounterResult();
     Player* tryKillPlayer(Unit*);
     Player* getNextPlayer(Unit*);
     void sub_0805E808();
