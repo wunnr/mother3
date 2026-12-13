@@ -95,6 +95,6 @@ private:
     u16 mBldAlpha;             // 0x78
     u16 mBldY;                 // 0x7A
 };
-MANAGER_DECL(GEngine);
+MANAGER_DECL_INLINE(GEngine);
 
 #endif  // BATTLE_GENGINE_H

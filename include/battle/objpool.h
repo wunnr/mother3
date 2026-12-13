@@ -30,7 +30,7 @@ public:
 
     Vector<PoolElement> mPools[4];
 };
-MANAGER_DECL(ObjChrPool)
+MANAGER_DECL_INLINE(ObjChrPool)
 
 class ObjPltPool : public Base {
 public:
@@ -47,7 +47,7 @@ public:
 
     Vector<PoolElement> mPool;
 };
-MANAGER_DECL(ObjPltPool)
+MANAGER_DECL_INLINE(ObjPltPool)
 
 extern const ClockData callback_clear__10ObjPltPool;
 extern const ClockData callback_clear__10ObjChrPool;

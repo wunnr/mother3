@@ -3,6 +3,7 @@
 
 #include "base.h"
 #include "battle/keyFocusManager.h"
+#include "global.h"
 #include "singleton.h"
 
 class Unit;
@@ -155,10 +156,74 @@ struct Sequencer {
     s32 _c;
 };
 
+class RoundBegin : public Event {
+public:
+    inline RoundBegin();
+    inline RoundBegin(u16 r);
+    SECTION_LINKONCE(_._10RoundBegin) virtual ~RoundBegin() {}
+    virtual void* getRTTI();
+    u16 round();
+
+    u16 mRoundNo;
+};
+RTTI_DECL_INLINE(RoundBegin);
+
+class RoundEnd : public Event {
+public:
+    inline RoundEnd();
+    inline RoundEnd(u16 r);
+    SECTION_LINKONCE(_._8RoundEnd) virtual ~RoundEnd() {}
+    virtual void* getRTTI();
+    u16 round();
+
+    u16 mRoundNo;
+};
+RTTI_DECL_INLINE(RoundEnd);
+
+struct UnitTurnBegin : public Event {
+    inline UnitTurnBegin();
+    inline UnitTurnBegin(Unit* u);
+    SECTION_LINKONCE(_._13UnitTurnBegin) virtual ~UnitTurnBegin() {}
+    virtual void* getRTTI();
+    Unit* unit();
+
+    Unit* mUnit;
+};
+RTTI_DECL_INLINE(UnitTurnBegin);
+
+struct UnitTurnEnd : public Event {
+    inline UnitTurnEnd();
+    inline UnitTurnEnd(Unit* u);
+    SECTION_LINKONCE(_._11UnitTurnEnd) virtual ~UnitTurnEnd() {}
+    virtual void* getRTTI();
+    Unit* unit();
+
+    Unit* mUnit;
+};
+RTTI_DECL_INLINE(UnitTurnEnd);
+
+struct ShowDownAsWin : public Event {
+    SECTION_LINKONCE(_._13ShowDownAsWin) virtual ~ShowDownAsWin() {}
+    virtual void* getRTTI();
+};
+RTTI_DECL_INLINE(ShowDownAsWin);
+
+struct ShowDownAsEscape : public Event {
+    SECTION_LINKONCE(_._16ShowDownAsEscape) virtual ~ShowDownAsEscape() {}
+    virtual void* getRTTI();
+};
+RTTI_DECL_INLINE(ShowDownAsEscape);
+
+struct ShowDownAsLose : public Event {
+    SECTION_LINKONCE(_._14ShowDownAsLose) virtual ~ShowDownAsLose() {}
+    virtual void* getRTTI();
+};
+RTTI_DECL_INLINE(ShowDownAsLose);
+
 class Battle : public Base {
 public:
-    Battle();
-    Battle(u16 id);
+    inline Battle();
+    inline Battle(u16 id);
     virtual ~Battle() override;
     virtual void* getRTTI();
 
@@ -247,73 +312,25 @@ public:
     Sequencer* _5c;
     KeyFocuser keyFocuser;
 };
+MANAGER_DECL_INLINE(Battle);
 
-class RoundBegin : public Event {
-public:
-    RoundBegin() : mRoundNo(0) {}
-    RoundBegin(u16 r) : mRoundNo(r) {}
-    virtual ~RoundBegin() {}
-    virtual void* getRTTI();
-    u16 round() { return mRoundNo; }
+inline RoundBegin::RoundBegin() : mRoundNo(0) {}
+inline RoundBegin::RoundBegin(u16 r) : mRoundNo(r) {}
+inline u16 RoundBegin::round() { return mRoundNo; }
 
-    u16 mRoundNo;
-};
+inline RoundEnd::RoundEnd() : mRoundNo(0) {}
+inline RoundEnd::RoundEnd(u16 r) : mRoundNo(r) {}
+inline u16 RoundEnd::round() { return mRoundNo; }
 
-class RoundEnd : public Event {
-public:
-    RoundEnd() : mRoundNo(0) {}
-    RoundEnd(u16 r) : mRoundNo(r) {}
-    virtual ~RoundEnd() {}
-    virtual void* getRTTI();
-    u16 round() { return mRoundNo; }
+inline UnitTurnBegin::UnitTurnBegin() {}
+inline UnitTurnBegin::UnitTurnBegin(Unit* u) : mUnit(u) {}
+inline Unit* UnitTurnBegin::unit() { return mUnit; }
 
-    u16 mRoundNo;
-};
+inline UnitTurnEnd::UnitTurnEnd() {}
+inline UnitTurnEnd::UnitTurnEnd(Unit* u) : mUnit(u) {}
+inline Unit* UnitTurnEnd::unit() { return mUnit; }
 
-struct UnitTurnBegin : public Event {
-    UnitTurnBegin() {}
-    UnitTurnBegin(Unit* u) : mUnit(u) {}
-    virtual ~UnitTurnBegin() {}
-    virtual void* getRTTI();
-    Unit* unit() { return mUnit; }
-
-    Unit* mUnit;
-};
-
-struct UnitTurnEnd : public Event {
-    UnitTurnEnd() {}
-    UnitTurnEnd(Unit* u) : mUnit(u) {}
-    virtual ~UnitTurnEnd() {}
-    virtual void* getRTTI();
-    Unit* unit() { return mUnit; }
-
-    Unit* mUnit;
-};
-
-struct ShowDownAsWin : public Event {
-    virtual ~ShowDownAsWin() {}
-    virtual void* getRTTI();
-};
-
-struct ShowDownAsLose : public Event {
-    virtual ~ShowDownAsLose() {}
-    virtual void* getRTTI();
-};
-
-struct ShowDownAsEscape : public Event {
-    virtual ~ShowDownAsEscape() {}
-    virtual void* getRTTI();
-};
-
-RTTI_DECL(RoundBegin);
-RTTI_DECL(RoundEnd);
-RTTI_DECL(UnitTurnBegin);
-RTTI_DECL(UnitTurnEnd);
-RTTI_DECL(ShowDownAsWin);
-RTTI_DECL(ShowDownAsLose);
-RTTI_DECL(ShowDownAsEscape);
-
-MANAGER_DECL(Battle);
+inline Battle::Battle() {}
 
 extern "C" bool IsBossBattle();
 extern "C" s32 randS32_(u32, u32);

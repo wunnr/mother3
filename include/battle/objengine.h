@@ -46,6 +46,6 @@ private:
     FixedArray<PaletteBank, 16> mPalettes;          // 0x948
     BattleFader* mFader;                            // 0xB4C
 };
-MANAGER_DECL(ObjEngine);
+MANAGER_DECL_INLINE(ObjEngine);
 
 #endif  // BATTLE_OBJ_ENGINE

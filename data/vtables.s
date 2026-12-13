@@ -147,7 +147,7 @@ _vt.6Battle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Battle
+	.4byte _._6Battle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Battle
@@ -376,7 +376,7 @@ _vt.14ShowDownAsLose::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14ShowDownAsLose
+	.4byte _._14ShowDownAsLose
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__14ShowDownAsLose
@@ -420,7 +420,7 @@ _vt.18ShowDownAsLoseRTTI::
 	.4byte getName__18ShowDownAsLoseRTTI
 	.2byte 0
 	.2byte 0
-	.4byte init__18ShowDownAsLoseRTTIUs
+	.4byte init__18ShowDownAsLoseRTTI
 
 _vt.16ShowDownAsEscape::
 	.2byte 0
@@ -428,7 +428,7 @@ _vt.16ShowDownAsEscape::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16ShowDownAsEscape
+	.4byte _._16ShowDownAsEscape
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__16ShowDownAsEscape
@@ -472,7 +472,7 @@ _vt.20ShowDownAsEscapeRTTI::
 	.4byte getName__20ShowDownAsEscapeRTTI
 	.2byte 0
 	.2byte 0
-	.4byte init__20ShowDownAsEscapeRTTIUs
+	.4byte init__20ShowDownAsEscapeRTTI
 
 _vt.13ShowDownAsWin::
 	.2byte 0
@@ -480,7 +480,7 @@ _vt.13ShowDownAsWin::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13ShowDownAsWin
+	.4byte _._13ShowDownAsWin
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__13ShowDownAsWin
@@ -524,7 +524,7 @@ _vt.17ShowDownAsWinRTTI::
 	.4byte getName__17ShowDownAsWinRTTI
 	.2byte 0
 	.2byte 0
-	.4byte init__17ShowDownAsWinRTTIUs
+	.4byte init__17ShowDownAsWinRTTI
 
 _vt.11UnitTurnEnd::
 	.2byte 0
@@ -532,7 +532,7 @@ _vt.11UnitTurnEnd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11UnitTurnEnd
+	.4byte _._11UnitTurnEnd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11UnitTurnEnd
@@ -584,7 +584,7 @@ _vt.13UnitTurnBegin::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13UnitTurnBegin
+	.4byte _._13UnitTurnBegin
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__13UnitTurnBegin
@@ -636,7 +636,7 @@ _vt.8RoundEnd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8RoundEnd
+	.4byte _._8RoundEnd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__8RoundEnd
@@ -688,7 +688,7 @@ _vt.10RoundBegin::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10RoundBegin
+	.4byte _._10RoundBegin
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__10RoundBegin
@@ -89996,7 +89996,7 @@ _vt.15PreSysClockRTTI::
 	.2byte 0
 	.4byte init__15PreSysClockRTTI
 
-_vt.Q211BattleFader1A::
+_vt.11BattleFader::
 	.2byte 0
 	.2byte 0
 	.4byte 0

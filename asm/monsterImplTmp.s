@@ -25142,11 +25142,11 @@ _._5Event:
 	.byte	0x1c
 	.4byte	0xe0d3
 	.byte	0x1
-	.ascii	"sub_0805DC1C\000"
+	.ascii	"updateEncounterResult\000"
 
 	.byte	0x5
 	.byte	0xca
-	.ascii	"sub_0805DC1C__6Battle\000"
+	.ascii	"updateEncounterResult__6Battle\000"
 
 	.byte	0x1
 	.byte	0x8

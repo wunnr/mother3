@@ -64,6 +64,6 @@ private:
     Point _28;                        // 0x28
     FixedArray<BgLayer, 4> mLayers;   // 0x2C
 };
-MANAGER_DECL(BGEngine);
+MANAGER_DECL_INLINE(BGEngine);
 
 #endif  // BATTLE_BGENGINE_H

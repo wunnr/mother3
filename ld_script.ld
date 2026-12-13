@@ -125,6 +125,7 @@ SECTIONS
         *.o(.gnu.linkonce.t._._11ResPtrSized);
         build/mother3/src/battle/system.o(.gnu.linkonce.t.*);
         *.o(.gnu.linkonce.t._._5Event);
+        build/mother3/src/battle/battle.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/battleImpl.o(.text);
         build/mother3/src/linkonce/playerImpl.o(.text);
         build/mother3/src/linkonce/playerskillImpl.o(.text);
@@ -140,8 +141,13 @@ SECTIONS
         build/mother3/src/linkonce/goodsImpl.o(.text);
         build/mother3/src/linkonce/goodsImpl.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/rom3b.o(.text);
-        build/mother3/src/linkonce/clockImpl.o(.text);
-        build/mother3/src/linkonce/keypadImpl.o(.text);
+        build/mother3/src/battle/clock.o(.gnu.linkonce.t.*);
+        build/mother3/src/battle/gengine.o(.gnu.linkonce.t.*);
+        build/mother3/src/battle/bgengine.o(.gnu.linkonce.t.*);
+        build/mother3/src/linkonce/inst1.o(.text);
+        build/mother3/src/battle/objengine.o(.gnu.linkonce.t.*);
+        build/mother3/src/battle/objchrpool.o(.gnu.linkonce.t.*);
+        build/mother3/src/battle/objpltpool.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/keypad.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/inst2.o(.text);
 
