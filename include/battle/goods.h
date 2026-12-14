@@ -9,7 +9,7 @@ struct GoodsInfo;
 
 class Goods : public Action {
 public:
-    Goods() {}
+    Goods();
     Goods(u16 id, Unit* user, u16 a2);
     virtual ~Goods() override;
 
@@ -65,6 +65,8 @@ public:
     u16 _4c;
 };
 
-RTTI_DECL(Goods);
+RTTI_DECL_INLINE(Goods);
+
+inline Goods::Goods() {}
 
 #endif  // BATTLE_GOODS_H

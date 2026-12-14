@@ -138,8 +138,8 @@ SECTIONS
         build/mother3/src/linkonce/monsterskillImpl.o(.text);
         build/mother3/src/linkonce/statusImpl.o(.text);
         build/mother3/src/linkonce/psiImpl.o(.text);
-        build/mother3/src/linkonce/goodsImpl.o(.text);
-        build/mother3/src/linkonce/goodsImpl.o(.gnu.linkonce.t.*);
+        build/mother3/src/battle/goods.o(.gnu.linkonce.t.*);
+        build/mother3/src/battle/goodsFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/rom3b.o(.text);
         build/mother3/src/battle/clock.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/gengine.o(.gnu.linkonce.t.*);
