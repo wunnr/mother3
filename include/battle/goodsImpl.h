@@ -33,15 +33,6 @@ extern "C" bool sub_08072648(u16);
 extern Status::Type gUnknown_080FB078[];
 bool statusWearOff(Unit*, Status::Type, bool);
 
-// TODO: move to DefaultGoods::isResisted
-// we are unable to inline DefaultGoods stuff at the moment
-static inline bool isResistedD(Action* t, Unit* target) {
-    if (t->effect() == EffectType::PPHeal && target->maxPP() <= 0) {
-        return true;
-    }
-    return t->Action::isResisted(target);
-}
-
 class DefaultGoods : public Goods {
 public:
     DefaultGoods(u16 id, Unit* user, u16 r2);
@@ -227,7 +218,7 @@ public:
     virtual ~SaltwaterGun() {}
 
     bool isResisted(Unit* target) {
-        if (isResistedD(this, target) == true) {
+        if (DefaultGoods::isResisted(target) == true) {
             return true;
         }
 
@@ -436,7 +427,7 @@ public:
     virtual ~EnemyBufferizer() {}
 
     bool isResisted(Unit* target) {
-        if (isResistedD(this, target) == true) {
+        if (DefaultGoods::isResisted(target) == true) {
             return true;
         }
         return IsBossBattle();
@@ -449,7 +440,7 @@ public:
     virtual ~EnemyWimperizer() {}
 
     bool isResisted(Unit* target) {
-        if (isResistedD(this, target) == true) {
+        if (DefaultGoods::isResisted(target) == true) {
             return true;
         }
         return IsBossBattle();
