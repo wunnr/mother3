@@ -10732,7 +10732,7 @@ _vt.5Ionia.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Ionia
+	.4byte _._5Ionia
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -10779,7 +10779,7 @@ _vt.5Ionia::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Ionia
+	.4byte _._5Ionia
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -11072,7 +11072,7 @@ _vt.6Fassad.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__6Fassad
+	.4byte _._6Fassad
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -11119,7 +11119,7 @@ _vt.6Fassad::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Fassad
+	.4byte _._6Fassad
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -11421,7 +11421,7 @@ _vt.4Wess.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__4Wess
+	.4byte _._4Wess
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -11468,7 +11468,7 @@ _vt.4Wess::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Wess
+	.4byte _._4Wess
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -11764,7 +11764,7 @@ _vt.4Alec.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__4Alec
+	.4byte _._4Alec
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -11811,7 +11811,7 @@ _vt.4Alec::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Alec
+	.4byte _._4Alec
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -11850,7 +11850,7 @@ _vt.4Alec::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A0758
+	.4byte onAction__4AlecP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -12110,7 +12110,7 @@ _vt.4Fuel.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__4Fuel
+	.4byte _._4Fuel
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -12157,7 +12157,7 @@ _vt.4Fuel::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Fuel
+	.4byte _._4Fuel
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -12450,7 +12450,7 @@ _vt.6Thomas.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__6Thomas
+	.4byte _._6Thomas
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -12497,7 +12497,7 @@ _vt.6Thomas::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Thomas
+	.4byte _._6Thomas
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -12790,7 +12790,7 @@ _vt.12DefaultGuest.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__12DefaultGuest
+	.4byte _._12DefaultGuest
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -12837,7 +12837,7 @@ _vt.12DefaultGuest::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12DefaultGuest
+	.4byte _._12DefaultGuest
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest

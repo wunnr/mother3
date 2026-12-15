@@ -129,7 +129,8 @@ SECTIONS
         build/mother3/src/linkonce/battleImpl.o(.text);
         build/mother3/src/linkonce/playerImpl.o(.text);
         build/mother3/src/linkonce/playerskillImpl.o(.text);
-        build/mother3/src/linkonce/guestImpl.o(.text);
+        build/mother3/src/battle/guest.o(.gnu.linkonce.t.*);
+        build/mother3/src/battle/guestFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/guestSkillFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/monsterImpl0.o(.text);
         build/mother3/asm/monsterImplTmp.o(.text);

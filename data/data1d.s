@@ -192,15 +192,15 @@ gUnknown_080F6D94:
     .4byte guest_callback2__FP5Guest+1
     .incbin "baserom.gba", 0x000F6D9C, 0x680
 
-    .global gUnknown_080F741C
-gUnknown_080F741C:
+    .global callback_unitturnbegin_DefaultGuest
+callback_unitturnbegin_DefaultGuest:
     .4byte 0xFFFF0000
-    .4byte sub_0809FD08+1
+    .4byte sub_0809FD08__FP4BaseP5Clock+1
 
-    .global gUnknown_080F7424
-gUnknown_080F7424:
+    .global callback_unitturnend_DefaultGuest
+callback_unitturnend_DefaultGuest:
     .4byte 0xFFFF0000
-    .4byte sub_0809FCE8+1
+    .4byte sub_0809FCE8__FP4BaseP5Clock+1
     .incbin "baserom.gba", 0x000F742C, 0xD00
 
     .global gUnknown_080F812C
