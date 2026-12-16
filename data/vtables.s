@@ -6713,7 +6713,7 @@ _vt.5Sniff::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -6967,7 +6967,7 @@ _vt.11SirenBeetle::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -7224,7 +7224,7 @@ _vt.9QuickFlip::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -7481,7 +7481,7 @@ _vt.19CantAttackMaskedMan::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -7735,7 +7735,7 @@ _vt.3Run::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -7989,7 +7989,7 @@ _vt.5Dance::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -8243,7 +8243,7 @@ _vt.9MakeLaugh::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -8497,7 +8497,7 @@ _vt.9Apologize::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -8751,7 +8751,7 @@ _vt.11TickleStick::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9008,7 +9008,7 @@ _vt.9ScaryMask::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9265,7 +9265,7 @@ _vt.9SmokeBomb::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9522,7 +9522,7 @@ _vt.13HypnoPendulum::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9779,7 +9779,7 @@ _vt.10WallStaple::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -10036,7 +10036,7 @@ _vt.4Bash::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -10323,7 +10323,7 @@ _vt.18DefaultPlayerSkill::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -13370,13 +13370,13 @@ _vt.12GuestSkill24::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.10AlecAttack::
 	.2byte 0
@@ -13624,13 +13624,13 @@ _vt.10AlecAttack::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.15AlecShakeWakeUp::
 	.2byte 0
@@ -13878,13 +13878,13 @@ _vt.15AlecShakeWakeUp::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.16FassadPunishizer::
 	.2byte 0
@@ -14132,13 +14132,13 @@ _vt.16FassadPunishizer::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.17DefaultGuestSkill::
 	.2byte 0
@@ -14386,13 +14386,13 @@ _vt.17DefaultGuestSkill::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 vt_09F4E320::
 	.2byte 0
@@ -48900,7 +48900,7 @@ _vt.14CallForHelp6th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp6th
+	.4byte _._14CallForHelp6th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49160,7 +49160,7 @@ _vt.17FireflyBuzzAround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17FireflyBuzzAround
+	.4byte _._17FireflyBuzzAround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49420,7 +49420,7 @@ _vt.13SoundAlarm3rd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13SoundAlarm3rd
+	.4byte _._13SoundAlarm3rd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49680,7 +49680,7 @@ _vt.22MiracleFassadEmitLight::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22MiracleFassadEmitLight
+	.4byte _._22MiracleFassadEmitLight
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49940,7 +49940,7 @@ _vt.15MonsterSkill237::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterSkill237
+	.4byte _._15MonsterSkill237
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50200,7 +50200,7 @@ _vt.17MechaStartBeeping::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MechaStartBeeping
+	.4byte _._17MechaStartBeeping
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50460,7 +50460,7 @@ _vt.16TLCTreeBabyBirds::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16TLCTreeBabyBirds
+	.4byte _._16TLCTreeBabyBirds
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50720,7 +50720,7 @@ _vt.17StrikeBarrierPose::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StrikeBarrierPose
+	.4byte _._17StrikeBarrierPose
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50980,7 +50980,7 @@ _vt.19BarrierTrioDropPose::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19BarrierTrioDropPose
+	.4byte _._19BarrierTrioDropPose
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -51240,7 +51240,7 @@ _vt.18BarrierPoseCrushed::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18BarrierPoseCrushed
+	.4byte _._18BarrierPoseCrushed
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -51500,7 +51500,7 @@ _vt.20MagmanEruptPyreflies::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20MagmanEruptPyreflies
+	.4byte _._20MagmanEruptPyreflies
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -51760,7 +51760,7 @@ _vt.20PigmaskCaptainRunOff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20PigmaskCaptainRunOff
+	.4byte _._20PigmaskCaptainRunOff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52020,7 +52020,7 @@ _vt.14ShortCircuited::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14ShortCircuited
+	.4byte _._14ShortCircuited
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52280,7 +52280,7 @@ _vt.13SoundAlarm2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13SoundAlarm2nd
+	.4byte _._13SoundAlarm2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52540,7 +52540,7 @@ _vt.23MrGenetorFinishCharging::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__23MrGenetorFinishCharging
+	.4byte _._23MrGenetorFinishCharging
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52800,7 +52800,7 @@ _vt.24MissMarshmallowTickedOff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__24MissMarshmallowTickedOff
+	.4byte _._24MissMarshmallowTickedOff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53060,7 +53060,7 @@ _vt.25FiercePorkTrooperAngerMax::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__25FiercePorkTrooperAngerMax
+	.4byte _._25FiercePorkTrooperAngerMax
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53320,7 +53320,7 @@ _vt.14CallForHelp5th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp5th
+	.4byte _._14CallForHelp5th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53580,7 +53580,7 @@ _vt.14CallForHelp4th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp4th
+	.4byte _._14CallForHelp4th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53840,7 +53840,7 @@ _vt.14MarchingAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MarchingAttack
+	.4byte _._14MarchingAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54100,7 +54100,7 @@ _vt.24MonsterSixteenBeatAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__24MonsterSixteenBeatAttack
+	.4byte _._24MonsterSixteenBeatAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54360,7 +54360,7 @@ _vt.14MonsterSkill94::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterSkill94
+	.4byte _._14MonsterSkill94
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54620,7 +54620,7 @@ _vt.19MonsterLookOtherWay::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19MonsterLookOtherWay
+	.4byte _._19MonsterLookOtherWay
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54880,7 +54880,7 @@ _vt.16MonsterPkFreezeG::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16MonsterPkFreezeG
+	.4byte _._16MonsterPkFreezeG
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55140,7 +55140,7 @@ _vt.16PigtuniaSowSeeds::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16PigtuniaSowSeeds
+	.4byte _._16PigtuniaSowSeeds
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55400,7 +55400,7 @@ _vt.14CallForHelp3rd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp3rd
+	.4byte _._14CallForHelp3rd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55660,7 +55660,7 @@ _vt.20SquawkingStickSqueak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20SquawkingStickSqueak
+	.4byte _._20SquawkingStickSqueak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55920,7 +55920,7 @@ _vt.15MonsterSkill156::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterSkill156
+	.4byte _._15MonsterSkill156
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56180,7 +56180,7 @@ _vt.13GooeyGooSplit::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13GooeyGooSplit
+	.4byte _._13GooeyGooSplit
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56443,7 +56443,7 @@ _vt.23SandLizardEatDungBeetle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__23SandLizardEatDungBeetle
+	.4byte _._23SandLizardEatDungBeetle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56703,7 +56703,7 @@ _vt.15OhSoSnakeEmerge::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15OhSoSnakeEmerge
+	.4byte _._15OhSoSnakeEmerge
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56963,7 +56963,7 @@ _vt.10SoundAlarm::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10SoundAlarm
+	.4byte _._10SoundAlarm
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -57223,7 +57223,7 @@ _vt.12MonsterGetUp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12MonsterGetUp
+	.4byte _._12MonsterGetUp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -57483,7 +57483,7 @@ _vt.17PseudoorShutDoors::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17PseudoorShutDoors
+	.4byte _._17PseudoorShutDoors
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -57743,7 +57743,7 @@ _vt.15DropFromCeiling::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15DropFromCeiling
+	.4byte _._15DropFromCeiling
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58003,7 +58003,7 @@ _vt.11CallForHelp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11CallForHelp
+	.4byte _._11CallForHelp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58263,7 +58263,7 @@ _vt.21WalkingBushieGreeting::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21WalkingBushieGreeting
+	.4byte _._21WalkingBushieGreeting
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58523,7 +58523,7 @@ _vt.14CallForHelp2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp2nd
+	.4byte _._14CallForHelp2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58783,7 +58783,7 @@ _vt.14MonsterSkillF1::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterSkillF1
+	.4byte _._14MonsterSkillF1
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59043,7 +59043,7 @@ _vt.17MonsterTurnAround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterTurnAround
+	.4byte _._17MonsterTurnAround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59303,7 +59303,7 @@ _vt.12ShieldKiller::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12ShieldKiller
+	.4byte _._12ShieldKiller
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59563,7 +59563,7 @@ _vt.14PaleGreenLight::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14PaleGreenLight
+	.4byte _._14PaleGreenLight
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59829,7 +59829,7 @@ _vt.15MonsterHealingA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterHealingA
+	.4byte _._15MonsterHealingA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60089,7 +60089,7 @@ _vt.20PigmaskMajorTimeBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20PigmaskMajorTimeBomb
+	.4byte _._20PigmaskMajorTimeBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60349,7 +60349,7 @@ _vt.10PorkyCough::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10PorkyCough
+	.4byte _._10PorkyCough
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60609,7 +60609,7 @@ _vt.13PowerUpSystem::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13PowerUpSystem
+	.4byte _._13PowerUpSystem
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60869,7 +60869,7 @@ _vt.17MonsterPkFlash2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPkFlash2nd
+	.4byte _._17MonsterPkFlash2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61129,7 +61129,7 @@ _vt.18MonsterPsiCounterA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18MonsterPsiCounterA
+	.4byte _._18MonsterPsiCounterA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61389,7 +61389,7 @@ _vt.17MonsterPsiShieldA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPsiShieldA
+	.4byte _._17MonsterPsiShieldA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61649,7 +61649,7 @@ _vt.15MonsterCounterA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterCounterA
+	.4byte _._15MonsterCounterA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61909,7 +61909,7 @@ _vt.14MonsterPkFlash::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterPkFlash
+	.4byte _._14MonsterPkFlash
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62169,7 +62169,7 @@ _vt.14MonsterShieldA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterShieldA
+	.4byte _._14MonsterShieldA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62429,7 +62429,7 @@ _vt.23CarpetMonsterYankCarpet::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__23CarpetMonsterYankCarpet
+	.4byte _._23CarpetMonsterYankCarpet
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62689,7 +62689,7 @@ _vt.14BatteryManJump::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14BatteryManJump
+	.4byte _._14BatteryManJump
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62949,7 +62949,7 @@ _vt.14MonsterPkLoveO::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterPkLoveO
+	.4byte _._14MonsterPkLoveO
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -63209,7 +63209,7 @@ _vt.14MonsterPkLoveA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterPkLoveA
+	.4byte _._14MonsterPkLoveA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -63469,7 +63469,7 @@ _vt.17MonsterPkThunderA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPkThunderA
+	.4byte _._17MonsterPkThunderA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -63729,7 +63729,7 @@ _vt.17MonsterPsiMagnetA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPsiMagnetA
+	.4byte _._17MonsterPsiMagnetA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -63989,7 +63989,7 @@ _vt.26NewFassadMusicalHornAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__26NewFassadMusicalHornAttack
+	.4byte _._26NewFassadMusicalHornAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -64249,7 +64249,7 @@ _vt.22MaskedManLightningBolt::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22MaskedManLightningBolt
+	.4byte _._22MaskedManLightningBolt
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -64509,7 +64509,7 @@ _vt.13MonsterAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13MonsterAttack
+	.4byte _._13MonsterAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -64769,7 +64769,7 @@ _vt.19RhinocerocketCharge::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19RhinocerocketCharge
+	.4byte _._19RhinocerocketCharge
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65029,7 +65029,7 @@ _vt.21FiercePorkTrooperJump::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21FiercePorkTrooperJump
+	.4byte _._21FiercePorkTrooperJump
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65289,7 +65289,7 @@ _vt.22JealousBassJamSessionB::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22JealousBassJamSessionB
+	.4byte _._22JealousBassJamSessionB
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65549,7 +65549,7 @@ _vt.22JealousBassJamSessionA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22JealousBassJamSessionA
+	.4byte _._22JealousBassJamSessionA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65809,7 +65809,7 @@ _vt.16ClaymanCrashDown::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16ClaymanCrashDown
+	.4byte _._16ClaymanCrashDown
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66069,7 +66069,7 @@ _vt.26LordPassionThrowEverything::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__26LordPassionThrowEverything
+	.4byte _._26LordPassionThrowEverything
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66329,7 +66329,7 @@ _vt.18MonsterComboAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18MonsterComboAttack
+	.4byte _._18MonsterComboAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66589,7 +66589,7 @@ _vt.24NKCyborgEndOfCenturyBeam::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__24NKCyborgEndOfCenturyBeam
+	.4byte _._24NKCyborgEndOfCenturyBeam
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66849,7 +66849,7 @@ _vt.21PigmaskMajorThrowBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21PigmaskMajorThrowBomb
+	.4byte _._21PigmaskMajorThrowBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67109,7 +67109,7 @@ _vt.14ExplosiveBlast::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14ExplosiveBlast
+	.4byte _._14ExplosiveBlast
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67369,7 +67369,7 @@ _vt.19MasterEddyWhirlpool::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19MasterEddyWhirlpool
+	.4byte _._19MasterEddyWhirlpool
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67629,7 +67629,7 @@ _vt.19FishRoeManLeapMouth::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19FishRoeManLeapMouth
+	.4byte _._19FishRoeManLeapMouth
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67889,7 +67889,7 @@ _vt.21MrGenetorDischargeZap::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21MrGenetorDischargeZap
+	.4byte _._21MrGenetorDischargeZap
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68149,7 +68149,7 @@ _vt.8HPSucker::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8HPSucker
+	.4byte _._8HPSucker
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68409,7 +68409,7 @@ _vt.21MechaTurtleMachineGun::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21MechaTurtleMachineGun
+	.4byte _._21MechaTurtleMachineGun
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68669,7 +68669,7 @@ _vt.18PorkTankFireCannon::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18PorkTankFireCannon
+	.4byte _._18PorkTankFireCannon
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68932,7 +68932,7 @@ _vt.18OhSoSnakeDiveWater::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18OhSoSnakeDiveWater
+	.4byte _._18OhSoSnakeDiveWater
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69192,7 +69192,7 @@ _vt.19SpinSomethingAround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19SpinSomethingAround
+	.4byte _._19SpinSomethingAround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69452,7 +69452,7 @@ _vt.9BloodSuck::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9BloodSuck
+	.4byte _._9BloodSuck
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69712,7 +69712,7 @@ _vt.11ShootFlames::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11ShootFlames
+	.4byte _._11ShootFlames
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69972,7 +69972,7 @@ _vt.19DefaultMonsterSkill::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19DefaultMonsterSkill
+	.4byte _._19DefaultMonsterSkill
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -81983,13 +81983,13 @@ _vt.5Goods::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -82263,13 +82263,13 @@ _vt.11TriviaCard4::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -82541,13 +82541,13 @@ _vt.11TriviaCard3::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -82819,13 +82819,13 @@ _vt.11TriviaCard2::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83097,13 +83097,13 @@ _vt.11TriviaCard1::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83375,13 +83375,13 @@ _vt.9DragoFang::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83653,13 +83653,13 @@ _vt.14ShieldSnatcher::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83931,13 +83931,13 @@ _vt.16CupOfLifenoodles::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -84209,13 +84209,13 @@ _vt.10SecretHerb::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -84487,13 +84487,13 @@ _vt.8PaperFan::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -84765,13 +84765,13 @@ _vt.11MadeYouLook::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85043,13 +85043,13 @@ _vt.15AttackAttractor::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85321,13 +85321,13 @@ _vt.15EnemyWimperizer::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85599,13 +85599,13 @@ _vt.15EnemyBufferizer::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85877,13 +85877,13 @@ _vt.9LottoMeal::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -86155,13 +86155,13 @@ _vt.9DoggyFood::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -86433,13 +86433,13 @@ _vt.14PeculiarCheese::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -86711,13 +86711,13 @@ _vt.8BugSpray::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -86989,13 +86989,13 @@ _vt.13AncientBanana::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -87267,13 +87267,13 @@ _vt.11HoneyShower::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -87545,13 +87545,13 @@ _vt.12SaltwaterGun::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -87823,13 +87823,13 @@ _vt.15NewYearsEveBomb::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -88104,13 +88104,13 @@ _vt.12DefaultGoods::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -96151,7 +96151,7 @@ _vt.11PlayerSkill::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -96416,13 +96416,13 @@ _vt.10GuestSkill::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.14GuestSkillRTTI::
 	.2byte 0

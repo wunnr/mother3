@@ -41,9 +41,9 @@ public:
     s32 hitChance() const override;
     s32 critChance() const override;
     bool redirectable() const override;
-    u32 action_288() override;
-    u32 action_290() override;
-    u32 action_298() override;
+    u16 userAttackSfx() const override;
+    u16 userCritSfx() const override;
+    u16 userMissSfx() const override;
 
     virtual u16 goods_2a0() const;
     // FAKE

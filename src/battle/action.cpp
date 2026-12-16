@@ -282,7 +282,7 @@ u8 Action::calcDidHit(Unit* target) {
 }
 
 void Action::tellMissed(Unit* target) {
-    sub_0807335C(action_298());
+    sub_0807335C(userMissSfx());
     sub_080736F8(target, 1);
 }
 
@@ -306,7 +306,7 @@ NONMATCH("asm/non_matching/skill/skill_08078D4C.inc", void Action::onDamage(Unit
             t /= 2;
         }
     }
-    sub_0807335C(crit == true ? action_290() : action_288());
+    sub_0807335C(crit == true ? userCritSfx() : userAttackSfx());
     hitPlayer(target, max(1, t), 1);
     onPlayAnim(target, crit);
 
@@ -352,7 +352,7 @@ NONMATCH("asm/non_matching/skill/sub_08079018.inc", void Action::onAttack(Unit* 
         t /= 2;
     }
 
-    sub_0807335C(crit == true ? action_290() : action_288());
+    sub_0807335C(crit == true ? userCritSfx() : userAttackSfx());
     hitPlayer(target, max(1, t), 1);
     onPlayAnim(target, crit);
 
@@ -410,7 +410,7 @@ NONMATCH("asm/non_matching/skill/sub_080793B8.inc", void Action::onPsiDamage(Uni
         }
     }
 
-    sub_0807335C(crit == true ? action_290() : action_288());
+    sub_0807335C(crit == true ? userCritSfx() : userAttackSfx());
     hitPlayer(target, max(1, t), 1);
     onPlayAnim(target, crit);
 

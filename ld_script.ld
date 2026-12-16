@@ -38,6 +38,11 @@ SECTIONS
         build/mother3/src/battle/guest.o(.text);
         build/mother3/src/battle/guestFactory.o(.text);
         build/mother3/src/battle/guestSkillFactory.o(.text);
+        build/mother3/src/battle/monsterInfo.o(.text);
+        build/mother3/src/battle/monsterFactory.o(.text);
+        build/mother3/src/battle/monsterSkillFactory.o(.text);
+        build/mother3/src/battle/statusFactory.o(.text);
+        build/mother3/src/battle/psiFactory.o(.text);
         build/mother3/src/battle/goods.o(.text);
         build/mother3/src/battle/goodsFactory.o(.text);
         build/mother3/src/battle/sndmon.o(.text);
@@ -135,7 +140,7 @@ SECTIONS
         build/mother3/src/linkonce/monsterImpl0.o(.text);
         build/mother3/asm/monsterImplTmp.o(.text);
         build/mother3/src/linkonce/monsterImpl2.o(.text);
-        build/mother3/src/linkonce/monsterskillImpl.o(.text);
+        build/mother3/src/battle/monsterSkillFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/statusImpl.o(.text);
         build/mother3/src/linkonce/psiImpl.o(.text);
         build/mother3/src/battle/goods.o(.gnu.linkonce.t.*);

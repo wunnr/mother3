@@ -124,8 +124,8 @@ void Bash::onAttack(Unit* TargetedUnit) {
     this->_BashTargetMonster->sub_080652E4(TargetedUnit->object_48());
     this->_BashTargetMonster->sub_080652E8(sp68.val1);
 
-    if ((u8)this->userAttackSfx(TargetedUnit) == true) {
-        bool sp88 = this->sub_0809EBBC__4Bash(TargetedUnit);
+    if ((u8)this->sub_0809ED04__4Bash(TargetedUnit) == true) {
+        bool sp88 = this->sub_0809EAF0__4Bash(TargetedUnit);
         if (sp88 == true) {
             KeyFocuser key;  // sp4
 
@@ -150,19 +150,19 @@ void Bash::onAttack(Unit* TargetedUnit) {
 
         }  // 37a
     }
-    if (this->sub_0809EC44__4Bash() == true) {
+    if (this->sub_0809EBA8__4Bash() == true) {
         new AutoCombo(this->_50, ComboRhythm(0x78, 0x28));
         new AutoComboResult(this->_54, ComboRhythm(0x78, 0x34));
     }  // 3ca
-    if (this->sub_0809EC04__4Bash() == true) {
+    if (this->sub_0809EB94__4Bash() == true) {
         playSound(0x0000064c);
         this->_BashTargetMonster->sub_08065348();
     }  // 402
     if (this->_BashTargetMonster != 0) {
         delete this->_BashTargetMonster;
     }  // 41a
-    if (this->sub_0809EBA8__4Bash(targetMonster) == true) {
-        this->sub_0809EB94__4Bash(targetMonster);
+    if (this->sub_0809EAA4__4Bash(targetMonster) == true) {
+        this->sub_0809E954__4Bash(targetMonster);
         targetMonster->setDeathAnim(0);
     } else if (0 < TargetedUnit->hpReal()) {
         if (TargetedUnit->hasStatus(3) == 1) {
@@ -172,7 +172,7 @@ void Bash::onAttack(Unit* TargetedUnit) {
         }  // 29c
     }  // 4ec
     sub_08073270();
-    this->sub_0809EAF0__4Bash();
+    this->sub_0809E910__4Bash();
 }
 
 extern "C" ASM_FUNC("asm/non_matching/playerskillImpl/hitChance__C4BashP4Unit.inc", void hitChance__C4BashP4Unit());

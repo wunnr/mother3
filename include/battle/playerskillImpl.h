@@ -10,15 +10,15 @@ public:
     Bash(u16 id, Unit* user);
     virtual ~Bash();
 
-    virtual void sub_0809ED04__4Bash();
-    virtual bool sub_0809EC44__4Bash();
-    virtual bool sub_0809EC04__4Bash();
-    virtual bool sub_0809EBBC__4Bash(Unit*);
-    virtual bool sub_0809EBA8__4Bash(Monster*);
-    virtual void sub_0809EB94__4Bash(Monster*);
-    virtual void sub_0809EAF0__4Bash();
-    virtual void sub_0809EAA4__4Bash();
-    virtual void sub_0809E954__4Bash();
+    virtual u16 sub_0809ED04__4Bash(Unit*) const;
+    virtual u16 sub_0809EC44__4Bash() const;
+    virtual u16 sub_0809EC04__4Bash() const;
+    virtual void sub_0809EBBC__4Bash();
+    virtual bool sub_0809EBA8__4Bash();
+    virtual bool sub_0809EB94__4Bash();
+    virtual bool sub_0809EAF0__4Bash(Unit*);
+    virtual bool sub_0809EAA4__4Bash(Monster*);
+    virtual void sub_0809E954__4Bash(Monster*);
     virtual void sub_0809E910__4Bash();
     virtual void sub_0809E8F0__4Bash();
 
