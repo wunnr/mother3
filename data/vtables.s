@@ -14996,7 +14996,7 @@ _vt.12MaskedMan2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6010
+	.4byte _._12MaskedMan2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -15043,7 +15043,7 @@ _vt.12MaskedMan2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6010
+	.4byte _._12MaskedMan2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -15082,7 +15082,7 @@ _vt.12MaskedMan2nd::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5DD4
+	.4byte onAction__12MaskedMan2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -15127,7 +15127,7 @@ _vt.12MaskedMan2nd::
 	.4byte alertActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5AD4
+	.4byte unit_e8__12MaskedMan2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_f0__14DefaultMonsterP6Action
@@ -15145,7 +15145,7 @@ _vt.12MaskedMan2nd::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5A00
+	.4byte setHP__12MaskedMan2ndi
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -15304,7 +15304,7 @@ _vt.12MaskedMan2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5F8C
+	.4byte calcAction__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -15418,12 +15418,12 @@ _vt.12MaskedMan2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5FC8
+	.4byte monster_3f0__12MaskedMan2nd
 
 vt_09F4EDB0::
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5A4C
+	.4byte monster_3f8__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -15447,28 +15447,28 @@ vt_09F4EDB0::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5F3C
+	.4byte sub_080A5F3C__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5EA4
+	.4byte sub_080A5EA4__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5E14
+	.4byte sub_080A5E14__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5C88
+	.4byte sub_080A5C88__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5B10
+	.4byte sub_080A5B10__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5A94
+	.4byte sub_080A5A94__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A59D0
+	.4byte sub_080A59D0__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A59BC
+	.4byte sub_080A59BC__12MaskedMan2nd
 
 _vt.21AbsolutelySafeCapsule.10UnitObject::
 	.2byte -32
@@ -15476,7 +15476,7 @@ _vt.21AbsolutelySafeCapsule.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6074
+	.4byte _._21AbsolutelySafeCapsule
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -15523,7 +15523,7 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6074
+	.4byte _._21AbsolutelySafeCapsule
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -15625,7 +15625,7 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A602C
+	.4byte setHP__21AbsolutelySafeCapsulei
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -15784,7 +15784,7 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6040
+	.4byte calcAction__21AbsolutelySafeCapsule
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -15930,7 +15930,7 @@ _vt.5Porky.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A697C
+	.4byte _._5Porky
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -15977,7 +15977,7 @@ _vt.5Porky::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A697C
+	.4byte _._5Porky
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -16016,7 +16016,7 @@ _vt.5Porky::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A647C
+	.4byte onAction__5PorkyP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -16034,7 +16034,7 @@ _vt.5Porky::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6238
+	.4byte unit_a0__5PorkyP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
@@ -16079,7 +16079,7 @@ _vt.5Porky::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6090
+	.4byte setHP__5Porkyi
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -16238,7 +16238,7 @@ _vt.5Porky::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6908
+	.4byte calcAction__5Porky
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -16379,52 +16379,52 @@ _vt.5Porky::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6890
+	.4byte sub_080A6890__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A67A0
+	.4byte sub_080A67A0__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A66BC
+	.4byte sub_080A66BC__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6620
+	.4byte sub_080A6620__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A658C
+	.4byte sub_080A658C__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6478
+	.4byte sub_080A6478__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6418
+	.4byte sub_080A6418__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A63B8
+	.4byte sub_080A63B8__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6358
+	.4byte sub_080A6358__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A62FC
+	.4byte sub_080A62FC__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A61E4
+	.4byte sub_080A61E4__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6190
+	.4byte sub_080A6190__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A613C
+	.4byte sub_080A613C__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A60E8
+	.4byte sub_080A60E8__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A60E4
+	.4byte sub_080A60E4__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A60A4
+	.4byte sub_080A60A4__5Porky
 
 _vt.14MechaPorky0607.10UnitObject::
 	.2byte -32
@@ -16432,7 +16432,7 @@ _vt.14MechaPorky0607.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6B50
+	.4byte _._14MechaPorky0607
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -16479,7 +16479,7 @@ _vt.14MechaPorky0607::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B50
+	.4byte _._14MechaPorky0607
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -16542,7 +16542,7 @@ _vt.14MechaPorky0607::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B18
+	.4byte onKill__14MechaPorky0607
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -16740,7 +16740,7 @@ _vt.14MechaPorky0607::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6A2C
+	.4byte calcAction__14MechaPorky0607
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -16854,7 +16854,7 @@ _vt.14MechaPorky0607::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6AA8
+	.4byte monster_3f0__14MechaPorky0607
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -16881,13 +16881,13 @@ _vt.14MechaPorky0607::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6A68
+	.4byte sub_080A6A68__14MechaPorky0607
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A69E8
+	.4byte sub_080A69E8__14MechaPorky0607
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6998
+	.4byte sub_080A6998__14MechaPorky0607
 
 _vt.10MechaPorky.10UnitObject::
 	.2byte -32
@@ -16895,7 +16895,7 @@ _vt.10MechaPorky.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6CE8
+	.4byte _._10MechaPorky
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -16942,7 +16942,7 @@ _vt.10MechaPorky::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6CE8
+	.4byte _._10MechaPorky
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -17005,7 +17005,7 @@ _vt.10MechaPorky::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6CB0
+	.4byte onKill__10MechaPorky
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -17203,7 +17203,7 @@ _vt.10MechaPorky::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6BC4
+	.4byte calcAction__10MechaPorky
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -17317,7 +17317,7 @@ _vt.10MechaPorky::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6C40
+	.4byte monster_3f0__10MechaPorky
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -17344,13 +17344,13 @@ _vt.10MechaPorky::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6C00
+	.4byte sub_080A6C00__10MechaPorky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B9C
+	.4byte sub_080A6B9C__10MechaPorky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B6C
+	.4byte sub_080A6B6C__10MechaPorky
 
 _vt.19NaturalKillerCyborg.10UnitObject::
 	.2byte -32
@@ -17358,7 +17358,7 @@ _vt.19NaturalKillerCyborg.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A769C
+	.4byte _._19NaturalKillerCyborg
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -17405,7 +17405,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A769C
+	.4byte _._19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -17444,7 +17444,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6F4C
+	.4byte onAction__19NaturalKillerCyborgP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -17459,7 +17459,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6D04
+	.4byte onActionReceive__19NaturalKillerCyborgP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -17666,7 +17666,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A751C
+	.4byte calcAction__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -17780,7 +17780,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7648
+	.4byte monster_3f0__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -17807,28 +17807,28 @@ _vt.19NaturalKillerCyborg::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7608
+	.4byte sub_080A7608__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A74E4
+	.4byte sub_080A74E4__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7448
+	.4byte sub_080A7448__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7298
+	.4byte sub_080A7298__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7238
+	.4byte sub_080A7238__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A71D8
+	.4byte sub_080A71D8__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7114
+	.4byte sub_080A7114__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7064
+	.4byte sub_080A7064__19NaturalKillerCyborg
 
 _vt.14PorkColonel2nd.10UnitObject::
 	.2byte -32
@@ -17836,7 +17836,7 @@ _vt.14PorkColonel2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A7814
+	.4byte _._14PorkColonel2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -17883,7 +17883,7 @@ _vt.14PorkColonel2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7814
+	.4byte _._14PorkColonel2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -17922,7 +17922,7 @@ _vt.14PorkColonel2nd::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A76B8
+	.4byte onAction__14PorkColonel2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -18144,7 +18144,7 @@ _vt.14PorkColonel2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A777C
+	.4byte calcAction__14PorkColonel2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -18290,7 +18290,7 @@ _vt.12NuclearRobot.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A79E0
+	.4byte _._12NuclearRobot
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -18337,7 +18337,7 @@ _vt.12NuclearRobot::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A79E0
+	.4byte _._12NuclearRobot
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -18385,7 +18385,7 @@ _vt.12NuclearRobot::
 	.4byte onActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A78A4
+	.4byte unit_88__12NuclearRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_90__4UnitP6Action
@@ -18394,13 +18394,13 @@ _vt.12NuclearRobot::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7830
+	.4byte unit_a0__12NuclearRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A79B4
+	.4byte onKill__12NuclearRobot
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -18598,10 +18598,10 @@ _vt.12NuclearRobot::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A798C
+	.4byte calcAction__12NuclearRobot
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A792C
+	.4byte monster_2c8__12NuclearRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onRoundBegin__7Monster
@@ -18739,7 +18739,7 @@ _vt.12NuclearRobot::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A78D0
+	.4byte sub_080A78D0__12NuclearRobot
 
 _vt.12UpgradedRobo.10UnitObject::
 	.2byte -32
@@ -18747,7 +18747,7 @@ _vt.12UpgradedRobo.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A7B14
+	.4byte _._12UpgradedRobo
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -18794,7 +18794,7 @@ _vt.12UpgradedRobo::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7B14
+	.4byte _._12UpgradedRobo
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -18833,7 +18833,7 @@ _vt.12UpgradedRobo::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A79FC
+	.4byte onAction__12UpgradedRoboP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -19055,7 +19055,7 @@ _vt.12UpgradedRobo::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7AC4
+	.4byte calcAction__12UpgradedRobo
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -19201,7 +19201,7 @@ _vt.14PorkLieutenant.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A7CF8
+	.4byte _._14PorkLieutenant
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -19248,7 +19248,7 @@ _vt.14PorkLieutenant::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7CF8
+	.4byte _._14PorkLieutenant
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -19287,7 +19287,7 @@ _vt.14PorkLieutenant::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7B30
+	.4byte onAction__14PorkLieutenantP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -19509,7 +19509,7 @@ _vt.14PorkLieutenant::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7BF4
+	.4byte calcAction__14PorkLieutenant
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -19649,13 +19649,13 @@ _vt.14PorkLieutenant::
 	.2byte 0
 	.4byte getHealthPercent__14DefaultMonsteri
 
-_vt.9MiracleFassad.10UnitObject::
+_vt.13MiracleFassad.10UnitObject::
 	.2byte -32
 	.2byte 0
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A84AC
+	.4byte _._13MiracleFassad
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -19696,13 +19696,13 @@ _vt.9MiracleFassad.10UnitObject::
 	.2byte 0
 	.4byte sub_08081994
 
-_vt.9MiracleFassad::
+_vt.13MiracleFassad::
 	.2byte 0
 	.2byte 0
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A84AC
+	.4byte _._13MiracleFassad
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -19741,7 +19741,7 @@ _vt.9MiracleFassad::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7EFC
+	.4byte onAction__13MiracleFassadP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -19933,7 +19933,7 @@ _vt.9MiracleFassad::
 	.4byte unit_268__4UnitUi
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7D14
+	.4byte removeOneStatus__13MiracleFassadUs
 	.2byte 0
 	.2byte 0
 	.4byte removeStatus__4UnitUs
@@ -19963,7 +19963,7 @@ _vt.9MiracleFassad::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A83E8
+	.4byte calcAction__13MiracleFassad
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -20080,7 +20080,7 @@ _vt.9MiracleFassad::
 	.4byte monster_3f0__14DefaultMonster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7DE0
+	.4byte monster_3f8__13MiracleFassad
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -20104,16 +20104,16 @@ _vt.9MiracleFassad::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8318
+	.4byte sub_080A8318__13MiracleFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A820C
+	.4byte sub_080A820C__13MiracleFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A80B4
+	.4byte sub_080A80B4__13MiracleFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7DA0
+	.4byte sub_080A7DA0__13MiracleFassad
 
 _vt.12MaskedMan1st.10UnitObject::
 	.2byte -32
@@ -20121,7 +20121,7 @@ _vt.12MaskedMan1st.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A87F8
+	.4byte _._12MaskedMan1st
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -20168,7 +20168,7 @@ _vt.12MaskedMan1st::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A87F8
+	.4byte _._12MaskedMan1st
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -20207,7 +20207,7 @@ _vt.12MaskedMan1st::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A84C8
+	.4byte onAction__12MaskedMan1stP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -20429,7 +20429,7 @@ _vt.12MaskedMan1st::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A86F0
+	.4byte calcAction__12MaskedMan1st
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -20570,7 +20570,7 @@ _vt.12MaskedMan1st::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8660
+	.4byte sub_080A8660__12MaskedMan1st
 
 _vt.9HuggyBomb.10UnitObject::
 	.2byte -32
@@ -20578,7 +20578,7 @@ _vt.9HuggyBomb.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A8CF8
+	.4byte _._9HuggyBomb
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -20625,7 +20625,7 @@ _vt.9HuggyBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8CF8
+	.4byte _._9HuggyBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -20664,7 +20664,7 @@ _vt.9HuggyBomb::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8854
+	.4byte onAction__9HuggyBombP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -20886,7 +20886,7 @@ _vt.9HuggyBomb::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8BF4
+	.4byte calcAction__9HuggyBomb
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -21027,22 +21027,22 @@ _vt.9HuggyBomb::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8BB4
+	.4byte sub_080A8BB4__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8B38
+	.4byte sub_080A8B38__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8ABC
+	.4byte sub_080A8ABC__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8A44
+	.4byte sub_080A8A44__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A89C8
+	.4byte sub_080A89C8__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8814
+	.4byte sub_080A8814__9HuggyBomb
 
 _vt.7TLCTree.10UnitObject::
 	.2byte -32
@@ -21050,7 +21050,7 @@ _vt.7TLCTree.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A8D94
+	.4byte _._7TLCTree
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -21097,7 +21097,7 @@ _vt.7TLCTree::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8D94
+	.4byte _._7TLCTree
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -21160,7 +21160,7 @@ _vt.7TLCTree::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8D78
+	.4byte onKill__7TLCTree
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -21358,7 +21358,7 @@ _vt.7TLCTree::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8D14
+	.4byte calcAction__7TLCTree
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -21504,7 +21504,7 @@ _vt.11BarrierTrio.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A96BC
+	.4byte _._11BarrierTrio
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -21551,7 +21551,7 @@ _vt.11BarrierTrio::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A96BC
+	.4byte _._11BarrierTrio
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -21599,13 +21599,13 @@ _vt.11BarrierTrio::
 	.4byte onActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9234
+	.4byte unit_88__11BarrierTrioP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A900C
+	.4byte onActionReceive__11BarrierTrioP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -21653,7 +21653,7 @@ _vt.11BarrierTrio::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8E04
+	.4byte setHP__11BarrierTrioi
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -21812,7 +21812,7 @@ _vt.11BarrierTrio::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9544
+	.4byte calcAction__11BarrierTrio
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -21878,7 +21878,7 @@ _vt.11BarrierTrio::
 	.4byte numWeaknesses__C7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8DB0
+	.4byte getWeakness__C11BarrierTrioi
 	.2byte 0
 	.2byte 0
 	.4byte battlePos__C7Monster
@@ -21926,7 +21926,7 @@ _vt.11BarrierTrio::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9648
+	.4byte monster_3f0__11BarrierTrio
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -21953,25 +21953,25 @@ _vt.11BarrierTrio::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9518
+	.4byte sub_080A9518__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9424
+	.4byte sub_080A9424__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9408
+	.4byte sub_080A9408__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A93EC
+	.4byte sub_080A93EC__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9360
+	.4byte sub_080A9360__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8FDC
+	.4byte sub_080A8FDC__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8E18
+	.4byte sub_080A8E18__11BarrierTrio
 
 _vt.9Dragonfly.10UnitObject::
 	.2byte -32
@@ -21979,7 +21979,7 @@ _vt.9Dragonfly.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A972C
+	.4byte _._9Dragonfly
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -22026,7 +22026,7 @@ _vt.9Dragonfly::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A972C
+	.4byte _._9Dragonfly
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -22287,7 +22287,7 @@ _vt.9Dragonfly::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A96D8
+	.4byte calcAction__9Dragonfly
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -22433,7 +22433,7 @@ _vt.13EerieSmile4th.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9834
+	.4byte _._13EerieSmile4th
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -22480,7 +22480,7 @@ _vt.13EerieSmile4th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9834
+	.4byte _._13EerieSmile4th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -22741,7 +22741,7 @@ _vt.13EerieSmile4th::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9748
+	.4byte calcAction__13EerieSmile4th
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -22855,7 +22855,7 @@ _vt.13EerieSmile4th::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A97CC
+	.4byte monster_3f0__13EerieSmile4th
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -22887,7 +22887,7 @@ _vt.8Titanian.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9874
+	.4byte _._8Titanian
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -22934,7 +22934,7 @@ _vt.8Titanian::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9874
+	.4byte _._8Titanian
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -23195,7 +23195,7 @@ _vt.8Titanian::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9850
+	.4byte calcAction__8Titanian
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -23341,7 +23341,7 @@ _vt.13EerieSmile2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9948
+	.4byte _._13EerieSmile2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -23388,7 +23388,7 @@ _vt.13EerieSmile2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9948
+	.4byte _._13EerieSmile2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -23649,7 +23649,7 @@ _vt.13EerieSmile2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9890
+	.4byte calcAction__13EerieSmile2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -23763,7 +23763,7 @@ _vt.13EerieSmile2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A98E0
+	.4byte monster_3f0__13EerieSmile2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -23795,7 +23795,7 @@ _vt.9Monkalrus.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9990
+	.4byte _._9Monkalrus
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -23842,7 +23842,7 @@ _vt.9Monkalrus::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9990
+	.4byte _._9Monkalrus
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -24103,7 +24103,7 @@ _vt.9Monkalrus::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9964
+	.4byte calcAction__9Monkalrus
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -24249,7 +24249,7 @@ _vt.13EerieSmile1st.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9A74
+	.4byte _._13EerieSmile1st
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -24296,7 +24296,7 @@ _vt.13EerieSmile1st::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9A74
+	.4byte _._13EerieSmile1st
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -24557,7 +24557,7 @@ _vt.13EerieSmile1st::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A99AC
+	.4byte calcAction__13EerieSmile1st
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -24671,7 +24671,7 @@ _vt.13EerieSmile1st::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9A0C
+	.4byte monster_3f0__13EerieSmile1st
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -24703,7 +24703,7 @@ _vt.13EerieSmile3rd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9B7C
+	.4byte _._13EerieSmile3rd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -24750,7 +24750,7 @@ _vt.13EerieSmile3rd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9B7C
+	.4byte _._13EerieSmile3rd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -25011,7 +25011,7 @@ _vt.13EerieSmile3rd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9A90
+	.4byte calcAction__13EerieSmile3rd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -25125,7 +25125,7 @@ _vt.13EerieSmile3rd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9B14
+	.4byte monster_3f0__13EerieSmile3rd
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -25157,7 +25157,7 @@ _vt.12Zombieshroom.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9C34
+	.4byte _._12Zombieshroom
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -25204,7 +25204,7 @@ _vt.12Zombieshroom::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9C34
+	.4byte _._12Zombieshroom
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -25465,7 +25465,7 @@ _vt.12Zombieshroom::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9B98
+	.4byte calcAction__12Zombieshroom
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -25611,7 +25611,7 @@ _vt.10MasterEddy.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9DD0
+	.4byte _._10MasterEddy
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -25658,7 +25658,7 @@ _vt.10MasterEddy::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9DD0
+	.4byte _._10MasterEddy
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -25697,7 +25697,7 @@ _vt.10MasterEddy::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9C50
+	.4byte onAction__10MasterEddyP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -25721,7 +25721,7 @@ _vt.10MasterEddy::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9D98
+	.4byte onKill__10MasterEddy
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -25919,7 +25919,7 @@ _vt.10MasterEddy::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9D64
+	.4byte calcAction__10MasterEddy
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -26065,7 +26065,7 @@ _vt.10FishRoeMan.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9E38
+	.4byte _._10FishRoeMan
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -26112,7 +26112,7 @@ _vt.10FishRoeMan::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9E38
+	.4byte _._10FishRoeMan
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -26175,7 +26175,7 @@ _vt.10FishRoeMan::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9E18
+	.4byte onKill__10FishRoeMan
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -26373,7 +26373,7 @@ _vt.10FishRoeMan::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9DEC
+	.4byte calcAction__10FishRoeMan
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -26519,7 +26519,7 @@ _vt.10NavySqueal.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9ECC
+	.4byte _._10NavySqueal
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -26566,7 +26566,7 @@ _vt.10NavySqueal::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9ECC
+	.4byte _._10NavySqueal
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -26827,7 +26827,7 @@ _vt.10NavySqueal::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9E54
+	.4byte calcAction__10NavySqueal
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -26973,7 +26973,7 @@ _vt.9NewFassad.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA418
+	.4byte _._9NewFassad
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -27020,7 +27020,7 @@ _vt.9NewFassad::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA418
+	.4byte _._9NewFassad
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -27059,7 +27059,7 @@ _vt.9NewFassad::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9F3C
+	.4byte onAction__9NewFassadP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -27251,7 +27251,7 @@ _vt.9NewFassad::
 	.4byte unit_268__4UnitUi
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9EE8
+	.4byte removeOneStatus__9NewFassadUs
 	.2byte 0
 	.2byte 0
 	.4byte removeStatus__4UnitUs
@@ -27281,7 +27281,7 @@ _vt.9NewFassad::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA1F8
+	.4byte calcAction__9NewFassad
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -27395,7 +27395,7 @@ _vt.9NewFassad::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA314
+	.4byte monster_3f0__9NewFassad
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -27422,19 +27422,19 @@ _vt.9NewFassad::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA2D4
+	.4byte sub_080AA2D4__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA19C
+	.4byte sub_080AA19C__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA11C
+	.4byte sub_080AA11C__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA09C
+	.4byte sub_080AA09C__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA080
+	.4byte sub_080AA080__9NewFassad
 
 _vt.7Hothead.10UnitObject::
 	.2byte -32
@@ -27442,7 +27442,7 @@ _vt.7Hothead.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA488
+	.4byte _._7Hothead
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -27489,7 +27489,7 @@ _vt.7Hothead::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA488
+	.4byte _._7Hothead
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -27750,7 +27750,7 @@ _vt.7Hothead::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA434
+	.4byte calcAction__7Hothead
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -27896,7 +27896,7 @@ _vt.8Blazefly.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA4F0
+	.4byte _._8Blazefly
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -27943,7 +27943,7 @@ _vt.8Blazefly::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA4F0
+	.4byte _._8Blazefly
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -28204,7 +28204,7 @@ _vt.8Blazefly::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA4A4
+	.4byte calcAction__8Blazefly
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -28350,7 +28350,7 @@ _vt.10ScaredyBot.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA5BC
+	.4byte _._10ScaredyBot
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -28397,7 +28397,7 @@ _vt.10ScaredyBot::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA5BC
+	.4byte _._10ScaredyBot
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -28658,7 +28658,7 @@ _vt.10ScaredyBot::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA50C
+	.4byte calcAction__10ScaredyBot
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -28804,7 +28804,7 @@ _vt.12SteelGorilla.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA974
+	.4byte _._12SteelGorilla
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -28851,7 +28851,7 @@ _vt.12SteelGorilla::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA974
+	.4byte _._12SteelGorilla
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -28905,7 +28905,7 @@ _vt.12SteelGorilla::
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA618
+	.4byte onActionReceive__12SteelGorillaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -29112,7 +29112,7 @@ _vt.12SteelGorilla::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA8D4
+	.4byte calcAction__12SteelGorilla
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -29253,13 +29253,13 @@ _vt.12SteelGorilla::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA82C
+	.4byte sub_080AA82C__12SteelGorilla
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA818
+	.4byte sub_080AA818__12SteelGorilla
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA5D8
+	.4byte sub_080AA5D8__12SteelGorilla
 
 _vt.7TenYeti.10UnitObject::
 	.2byte -32
@@ -29267,7 +29267,7 @@ _vt.7TenYeti.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA9E0
+	.4byte _._7TenYeti
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -29314,7 +29314,7 @@ _vt.7TenYeti::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA9E0
+	.4byte _._7TenYeti
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -29575,7 +29575,7 @@ _vt.7TenYeti::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA990
+	.4byte calcAction__7TenYeti
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -29721,7 +29721,7 @@ _vt.9ChillyDog.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAA40
+	.4byte _._9ChillyDog
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -29768,7 +29768,7 @@ _vt.9ChillyDog::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAA40
+	.4byte _._9ChillyDog
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -30029,7 +30029,7 @@ _vt.9ChillyDog::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA9FC
+	.4byte calcAction__9ChillyDog
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -30175,7 +30175,7 @@ _vt.13PorkCommander.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAAD8
+	.4byte _._13PorkCommander
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -30222,7 +30222,7 @@ _vt.13PorkCommander::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAAD8
+	.4byte _._13PorkCommander
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -30483,7 +30483,7 @@ _vt.13PorkCommander::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAA5C
+	.4byte calcAction__13PorkCommander
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -30629,7 +30629,7 @@ _vt.15AlmostMechaLion.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAC80
+	.4byte _._15AlmostMechaLion
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -30676,7 +30676,7 @@ _vt.15AlmostMechaLion::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAC80
+	.4byte _._15AlmostMechaLion
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -30937,10 +30937,10 @@ _vt.15AlmostMechaLion::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAB98
+	.4byte calcAction__15AlmostMechaLion
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAB38
+	.4byte monster_2c8__15AlmostMechaLionP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onRoundBegin__7Monster
@@ -31078,7 +31078,7 @@ _vt.15AlmostMechaLion::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAAF4
+	.4byte sub_080AAAF4__15AlmostMechaLion
 
 _vt.7BroTeam.10UnitObject::
 	.2byte -32
@@ -31086,7 +31086,7 @@ _vt.7BroTeam.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAD94
+	.4byte _._7BroTeam
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -31133,7 +31133,7 @@ _vt.7BroTeam::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAD94
+	.4byte _._7BroTeam
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -31172,7 +31172,7 @@ _vt.7BroTeam::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAC9C
+	.4byte onAction__7BroTeamP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -31394,7 +31394,7 @@ _vt.7BroTeam::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAD64
+	.4byte calcAction__7BroTeam
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -31540,7 +31540,7 @@ _vt.9MrGenetor.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB168
+	.4byte _._9MrGenetor
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -31587,7 +31587,7 @@ _vt.9MrGenetor::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB168
+	.4byte _._9MrGenetor
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -31626,7 +31626,7 @@ _vt.9MrGenetor::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAE94
+	.4byte onAction__9MrGenetorP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -31689,7 +31689,7 @@ _vt.9MrGenetor::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AADB0
+	.4byte setHP__9MrGenetori
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -31848,7 +31848,7 @@ _vt.9MrGenetor::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB03C
+	.4byte calcAction__9MrGenetor
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -31872,7 +31872,7 @@ _vt.9MrGenetor::
 	.4byte monster_2f8__7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AADD4
+	.4byte monster_300__9MrGenetori
 	.2byte 0
 	.2byte 0
 	.4byte monster_308__7MonsterRC3Msg
@@ -31962,7 +31962,7 @@ _vt.9MrGenetor::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB100
+	.4byte monster_3f0__9MrGenetor
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -31989,16 +31989,16 @@ _vt.9MrGenetor::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAFD8
+	.4byte sub_080AAFD8__9MrGenetor
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAFA4
+	.4byte sub_080AAFA4__9MrGenetor
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAF94
+	.4byte sub_080AAF94__9MrGenetor
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAE54
+	.4byte sub_080AAE54__9MrGenetor
 
 _vt.15MissMarshmallow.10UnitObject::
 	.2byte -32
@@ -32006,7 +32006,7 @@ _vt.15MissMarshmallow.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB32C
+	.4byte _._15MissMarshmallow
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -32053,7 +32053,7 @@ _vt.15MissMarshmallow::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB32C
+	.4byte _._15MissMarshmallow
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -32314,7 +32314,7 @@ _vt.15MissMarshmallow::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB1E4
+	.4byte calcAction__15MissMarshmallow
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -32428,7 +32428,7 @@ _vt.15MissMarshmallow::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB2C4
+	.4byte monster_3f0__15MissMarshmallow
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -32455,13 +32455,13 @@ _vt.15MissMarshmallow::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB284
+	.4byte sub_080AB284__15MissMarshmallow
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB1B0
+	.4byte sub_080AB1B0__15MissMarshmallow
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB184
+	.4byte sub_080AB184__15MissMarshmallow
 
 _vt.11SurpriseBox.10UnitObject::
 	.2byte -32
@@ -32469,7 +32469,7 @@ _vt.11SurpriseBox.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB3A8
+	.4byte _._11SurpriseBox
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -32516,7 +32516,7 @@ _vt.11SurpriseBox::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB3A8
+	.4byte _._11SurpriseBox
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -32777,7 +32777,7 @@ _vt.11SurpriseBox::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB348
+	.4byte calcAction__11SurpriseBox
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -32923,7 +32923,7 @@ _vt.10BatteryMan.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB41C
+	.4byte _._10BatteryMan
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -32970,7 +32970,7 @@ _vt.10BatteryMan::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB41C
+	.4byte _._10BatteryMan
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -33231,7 +33231,7 @@ _vt.10BatteryMan::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB3C4
+	.4byte calcAction__10BatteryMan
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -33377,7 +33377,7 @@ _vt.9MinorRobo.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB7A8
+	.4byte _._9MinorRobo
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -33424,7 +33424,7 @@ _vt.9MinorRobo::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB7A8
+	.4byte _._9MinorRobo
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -33478,7 +33478,7 @@ _vt.9MinorRobo::
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB478
+	.4byte onActionReceive__9MinorRoboP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -33685,7 +33685,7 @@ _vt.9MinorRobo::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB6B8
+	.4byte calcAction__9MinorRobo
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -33799,7 +33799,7 @@ _vt.9MinorRobo::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB758
+	.4byte monster_3f0__9MinorRobo
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -33826,13 +33826,13 @@ _vt.9MinorRobo::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB660
+	.4byte sub_080AB660__9MinorRobo
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB650
+	.4byte sub_080AB650__9MinorRobo
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB438
+	.4byte sub_080AB438__9MinorRobo
 
 _vt.11SadJunkHeap.10UnitObject::
 	.2byte -32
@@ -33840,7 +33840,7 @@ _vt.11SadJunkHeap.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABA1C
+	.4byte _._11SadJunkHeap
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -33887,7 +33887,7 @@ _vt.11SadJunkHeap::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABA1C
+	.4byte _._11SadJunkHeap
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -33926,7 +33926,7 @@ _vt.11SadJunkHeap::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB824
+	.4byte onAction__11SadJunkHeapP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -34118,7 +34118,7 @@ _vt.11SadJunkHeap::
 	.4byte unit_268__4UnitUi
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB7C4
+	.4byte removeOneStatus__11SadJunkHeapUs
 	.2byte 0
 	.2byte 0
 	.4byte removeStatus__4UnitUs
@@ -34148,7 +34148,7 @@ _vt.11SadJunkHeap::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB98C
+	.4byte calcAction__11SadJunkHeap
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -34289,7 +34289,7 @@ _vt.11SadJunkHeap::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB924
+	.4byte sub_080AB924__11SadJunkHeap
 
 _vt.11AtomicRobot.10UnitObject::
 	.2byte -32
@@ -34297,7 +34297,7 @@ _vt.11AtomicRobot.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABB24
+	.4byte _._11AtomicRobot
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -34344,7 +34344,7 @@ _vt.11AtomicRobot::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABB24
+	.4byte _._11AtomicRobot
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -34392,7 +34392,7 @@ _vt.11AtomicRobot::
 	.4byte onActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABAAC
+	.4byte unit_88__11AtomicRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_90__4UnitP6Action
@@ -34401,13 +34401,13 @@ _vt.11AtomicRobot::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABA38
+	.4byte unit_a0__11AtomicRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABAFC
+	.4byte onKill__11AtomicRobot
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -34605,7 +34605,7 @@ _vt.11AtomicRobot::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABAD8
+	.4byte calcAction__11AtomicRobot
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -34751,7 +34751,7 @@ _vt.9Barricade.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABBA4
+	.4byte _._9Barricade
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -34798,7 +34798,7 @@ _vt.9Barricade::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABBA4
+	.4byte _._9Barricade
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -35059,7 +35059,7 @@ _vt.9Barricade::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABB40
+	.4byte calcAction__9Barricade
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -35205,7 +35205,7 @@ _vt.20WomanizingPigMask2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABE6C
+	.4byte _._20WomanizingPigMask2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -35252,7 +35252,7 @@ _vt.20WomanizingPigMask2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABE6C
+	.4byte _._20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -35291,7 +35291,7 @@ _vt.20WomanizingPigMask2nd::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABC00
+	.4byte onAction__20WomanizingPigMask2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -35513,7 +35513,7 @@ _vt.20WomanizingPigMask2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABDBC
+	.4byte calcAction__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -35627,7 +35627,7 @@ _vt.20WomanizingPigMask2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABE0C
+	.4byte monster_3f0__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -35654,24 +35654,24 @@ _vt.20WomanizingPigMask2nd::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABD3C
+	.4byte sub_080ABD3C__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABD28
+	.4byte sub_080ABD28__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABCD4
+	.4byte sub_080ABCD4__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABBC0
+	.4byte sub_080ABBC0__20WomanizingPigMask2nd
 
-_vt.20WomanizingPigmask1st.10UnitObject::
+_vt.20WomanizingPigMask1st.10UnitObject::
 	.2byte -32
 	.2byte 0
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC1B4
+	.4byte _._20WomanizingPigMask1st
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -35712,13 +35712,13 @@ _vt.20WomanizingPigmask1st.10UnitObject::
 	.2byte 0
 	.4byte sub_08081994
 
-_vt.20WomanizingPigmask1st::
+_vt.20WomanizingPigMask1st::
 	.2byte 0
 	.2byte 0
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC1B4
+	.4byte _._20WomanizingPigMask1st
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -35757,7 +35757,7 @@ _vt.20WomanizingPigmask1st::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABF7C
+	.4byte onAction__20WomanizingPigMask1stP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -35820,7 +35820,7 @@ _vt.20WomanizingPigmask1st::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABE88
+	.4byte setHP__20WomanizingPigMask1sti
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -35979,7 +35979,7 @@ _vt.20WomanizingPigmask1st::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC044
+	.4byte calcAction__20WomanizingPigMask1st
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -36125,7 +36125,7 @@ _vt.11WoundupBear.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC210
+	.4byte _._11WoundupBear
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -36172,7 +36172,7 @@ _vt.11WoundupBear::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC210
+	.4byte _._11WoundupBear
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -36433,7 +36433,7 @@ _vt.11WoundupBear::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC1D0
+	.4byte calcAction__11WoundupBear
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -36579,7 +36579,7 @@ _vt.11MechaTurtle.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC360
+	.4byte _._11MechaTurtle
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -36626,7 +36626,7 @@ _vt.11MechaTurtle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC360
+	.4byte _._11MechaTurtle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -36809,7 +36809,7 @@ _vt.11MechaTurtle::
 	.4byte kindness__C4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC22C
+	.4byte getElementWeakness__C11MechaTurtleUi
 	.2byte 0
 	.2byte 0
 	.4byte getStatusWeakness__C4UnitUs
@@ -36887,7 +36887,7 @@ _vt.11MechaTurtle::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC2A0
+	.4byte calcAction__11MechaTurtle
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -36902,7 +36902,7 @@ _vt.11MechaTurtle::
 	.4byte scaledExperience__14DefaultMonster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC260
+	.4byte calcItemDrop__11MechaTurtle
 	.2byte 0
 	.2byte 0
 	.4byte scaledMoney__7Monster
@@ -37001,7 +37001,7 @@ _vt.11MechaTurtle::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC2FC
+	.4byte monster_3f0__11MechaTurtle
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -37033,7 +37033,7 @@ _vt.11JealousBass.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC574
+	.4byte _._11JealousBass
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -37080,7 +37080,7 @@ _vt.11JealousBass::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC574
+	.4byte _._11JealousBass
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -37341,7 +37341,7 @@ _vt.11JealousBass::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC4A8
+	.4byte calcAction__11JealousBass
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -37455,7 +37455,7 @@ _vt.11JealousBass::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC548
+	.4byte monster_3f0__11JealousBass
 	.2byte 0
 	.2byte 0
 	.4byte monster_3f8__14DefaultMonster
@@ -37482,13 +37482,13 @@ _vt.11JealousBass::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC408
+	.4byte sub_080AC408__11JealousBass
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC3BC
+	.4byte sub_080AC3BC__11JealousBass
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC37C
+	.4byte sub_080AC37C__11JealousBass
 
 _vt.10BeatenDrum.10UnitObject::
 	.2byte -32
@@ -37496,7 +37496,7 @@ _vt.10BeatenDrum.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC6E8
+	.4byte _._10BeatenDrum
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -37543,7 +37543,7 @@ _vt.10BeatenDrum::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC6E8
+	.4byte _._10BeatenDrum
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -37582,7 +37582,7 @@ _vt.10BeatenDrum::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC590
+	.4byte onAction__10BeatenDrumP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -37804,7 +37804,7 @@ _vt.10BeatenDrum::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC678
+	.4byte calcAction__10BeatenDrum
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -37950,7 +37950,7 @@ _vt.13WailingGuitar.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC734
+	.4byte _._13WailingGuitar
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -37997,7 +37997,7 @@ _vt.13WailingGuitar::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC734
+	.4byte _._13WailingGuitar
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -38258,7 +38258,7 @@ _vt.13WailingGuitar::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC704
+	.4byte calcAction__13WailingGuitar
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -38404,7 +38404,7 @@ _vt.10StickySlug.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC7C8
+	.4byte _._10StickySlug
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -38451,7 +38451,7 @@ _vt.10StickySlug::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC7C8
+	.4byte _._10StickySlug
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -38712,7 +38712,7 @@ _vt.10StickySlug::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC7A0
+	.4byte calcAction__10StickySlug
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -38721,7 +38721,7 @@ _vt.10StickySlug::
 	.4byte onRoundBegin__7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC750
+	.4byte onRoundEnd__10StickySlug
 	.2byte 0
 	.2byte 0
 	.4byte scaledExperience__14DefaultMonster
@@ -38858,7 +38858,7 @@ _vt.8Pigtunia.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC834
+	.4byte _._8Pigtunia
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -38905,7 +38905,7 @@ _vt.8Pigtunia::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC834
+	.4byte _._8Pigtunia
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -39166,7 +39166,7 @@ _vt.8Pigtunia::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC7E4
+	.4byte calcAction__8Pigtunia
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -39312,7 +39312,7 @@ _vt.11Cattlesnake.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC8CC
+	.4byte _._11Cattlesnake
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -39359,7 +39359,7 @@ _vt.11Cattlesnake::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC8CC
+	.4byte _._11Cattlesnake
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -39620,7 +39620,7 @@ _vt.11Cattlesnake::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC850
+	.4byte calcAction__11Cattlesnake
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -39766,7 +39766,7 @@ _vt.10StickyGlop.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACA74
+	.4byte _._10StickyGlop
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -39813,7 +39813,7 @@ _vt.10StickyGlop::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACA74
+	.4byte _._10StickyGlop
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -40074,7 +40074,7 @@ _vt.10StickyGlop::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC9D4
+	.4byte calcAction__10StickyGlop
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -40191,7 +40191,7 @@ _vt.10StickyGlop::
 	.4byte monster_3f0__14DefaultMonster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC928
+	.4byte monster_3f8__10StickyGlop
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -40215,13 +40215,13 @@ _vt.10StickyGlop::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC9A8
+	.4byte sub_080AC9A8__10StickyGlop
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC954
+	.4byte sub_080AC954__10StickyGlop
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC8E8
+	.4byte sub_080AC8E8__10StickyGlop
 
 _vt.10SandLizard.10UnitObject::
 	.2byte -32
@@ -40229,7 +40229,7 @@ _vt.10SandLizard.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACAD0
+	.4byte _._10SandLizard
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -40276,7 +40276,7 @@ _vt.10SandLizard::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACAD0
+	.4byte _._10SandLizard
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -40537,7 +40537,7 @@ _vt.10SandLizard::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACA90
+	.4byte calcAction__10SandLizard
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -40683,7 +40683,7 @@ _vt.8PorkTank.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACCE4
+	.4byte _._8PorkTank
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -40730,7 +40730,7 @@ _vt.8PorkTank::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACCE4
+	.4byte _._8PorkTank
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -40991,7 +40991,7 @@ _vt.8PorkTank::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACC04
+	.4byte calcAction__8PorkTank
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -41108,7 +41108,7 @@ _vt.8PorkTank::
 	.4byte monster_3f0__14DefaultMonster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACAEC
+	.4byte monster_3f8__8PorkTank
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -41132,13 +41132,13 @@ _vt.8PorkTank::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACCA4
+	.4byte sub_080ACCA4__8PorkTank
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACBD4
+	.4byte sub_080ACBD4__8PorkTank
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACB58
+	.4byte sub_080ACB58__8PorkTank
 
 _vt.11PorkSoldier.10UnitObject::
 	.2byte -32
@@ -41146,7 +41146,7 @@ _vt.11PorkSoldier.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACF20
+	.4byte _._11PorkSoldier
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -41193,7 +41193,7 @@ _vt.11PorkSoldier::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACF20
+	.4byte _._11PorkSoldier
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -41232,7 +41232,7 @@ _vt.11PorkSoldier::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACD84
+	.4byte onAction__11PorkSoldierP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -41250,7 +41250,7 @@ _vt.11PorkSoldier::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACD00
+	.4byte unit_a0__11PorkSoldierP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
@@ -41454,7 +41454,7 @@ _vt.11PorkSoldier::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACE64
+	.4byte calcAction__11PorkSoldier
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -41600,7 +41600,7 @@ _vt.8Pseudoor.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD074
+	.4byte _._8Pseudoor
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -41647,7 +41647,7 @@ _vt.8Pseudoor::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD074
+	.4byte _._8Pseudoor
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -41686,7 +41686,7 @@ _vt.8Pseudoor::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACF3C
+	.4byte onAction__8PseudoorP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -41908,7 +41908,7 @@ _vt.8Pseudoor::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD004
+	.4byte calcAction__8Pseudoor
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -42054,7 +42054,7 @@ _vt.12RockingGhost.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD198
+	.4byte _._12RockingGhost
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -42101,7 +42101,7 @@ _vt.12RockingGhost::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD198
+	.4byte _._12RockingGhost
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -42362,10 +42362,10 @@ _vt.12RockingGhost::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD10C
+	.4byte calcAction__12RockingGhost
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD090
+	.4byte monster_2c8__12RockingGhostP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onRoundBegin__7Monster
@@ -42508,7 +42508,7 @@ _vt.8Arachnid.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD304
+	.4byte _._8Arachnid
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -42555,7 +42555,7 @@ _vt.8Arachnid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD304
+	.4byte _._8Arachnid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -42594,7 +42594,7 @@ _vt.8Arachnid::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD204
+	.4byte onAction__8ArachnidP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -42816,7 +42816,7 @@ _vt.8Arachnid::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD2C8
+	.4byte calcAction__8Arachnid
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -42825,7 +42825,7 @@ _vt.8Arachnid::
 	.4byte onRoundBegin__7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD1B4
+	.4byte onRoundEnd__8Arachnid
 	.2byte 0
 	.2byte 0
 	.4byte scaledExperience__14DefaultMonster
@@ -42962,7 +42962,7 @@ _vt.11MobileGrave.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD364
+	.4byte _._11MobileGrave
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -43009,7 +43009,7 @@ _vt.11MobileGrave::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD364
+	.4byte _._11MobileGrave
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -43270,7 +43270,7 @@ _vt.11MobileGrave::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD320
+	.4byte calcAction__11MobileGrave
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -43416,7 +43416,7 @@ _vt.9OhSoSnake.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD694
+	.4byte _._9OhSoSnake
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -43463,7 +43463,7 @@ _vt.9OhSoSnake::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD694
+	.4byte _._9OhSoSnake
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -43502,7 +43502,7 @@ _vt.9OhSoSnake::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD3E4
+	.4byte onAction__9OhSoSnakeP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -43646,7 +43646,7 @@ _vt.9OhSoSnake::
 	.4byte kindness__C4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD380
+	.4byte getElementWeakness__C9OhSoSnakeUi
 	.2byte 0
 	.2byte 0
 	.4byte getStatusWeakness__C4UnitUs
@@ -43724,7 +43724,7 @@ _vt.9OhSoSnake::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD5D0
+	.4byte calcAction__9OhSoSnake
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -43865,16 +43865,16 @@ _vt.9OhSoSnake::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD568
+	.4byte sub_080AD568__9OhSoSnake
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD51C
+	.4byte sub_080AD51C__9OhSoSnake
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD4E8
+	.4byte sub_080AD4E8__9OhSoSnake
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD3A4
+	.4byte sub_080AD3A4__9OhSoSnake
 
 _vt.7Clayman.10UnitObject::
 	.2byte -32
@@ -45713,7 +45713,7 @@ _vt.12BaldingEagle::
 	.2byte 0
 	.4byte getHealthPercent__14DefaultMonsteri
 
-_vt.11WalkingBush.10UnitObject::
+_vt.13WalkingBushie.10UnitObject::
 	.2byte -32
 	.2byte 0
 	.4byte 0
@@ -45760,7 +45760,7 @@ _vt.11WalkingBush.10UnitObject::
 	.2byte 0
 	.4byte sub_08081994
 
-_vt.11WalkingBush::
+_vt.13WalkingBushie::
 	.2byte 0
 	.2byte 0
 	.4byte 0
@@ -47081,7 +47081,7 @@ _vt.15BakedYammonster.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte _._17BakedYammomonster
+	.4byte _._15BakedYammonster
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -47128,7 +47128,7 @@ _vt.15BakedYammonster::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte _._17BakedYammomonster
+	.4byte _._15BakedYammonster
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -47167,7 +47167,7 @@ _vt.15BakedYammonster::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte onAction__17BakedYammomonsterP6Action
+	.4byte onAction__15BakedYammonsterP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -47389,7 +47389,7 @@ _vt.15BakedYammonster::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte calcAction__17BakedYammomonster
+	.4byte calcAction__15BakedYammonster
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action

@@ -217,15 +217,15 @@ gUnknown_080F87B4:
 gUnknown_080F87C8:
     .incbin "baserom.gba", 0x000F87C8, 0x694
 
-    .global gUnknown_080F8E5C
-gUnknown_080F8E5C:
+    .global callback_unitturnbegin_DefaultMonster
+callback_unitturnbegin_DefaultMonster:
     .4byte 0xFFFF0000
-    .4byte sub_080A187C+1
+    .4byte sub_080A187C__FP4BaseP5Clock+1
 
-    .global gUnknown_080F8E64
-gUnknown_080F8E64:
+    .global callback_unitturnend_DefaultMonster
+callback_unitturnend_DefaultMonster:
     .4byte 0xFFFF0000
-    .4byte sub_080A184C+1
+    .4byte sub_080A184C__FP4BaseP5Clock+1
 
     .global gUnknown_080F8E6C
 gUnknown_080F8E6C:
