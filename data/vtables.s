@@ -78058,7 +78058,7 @@ _vt.9HealingGO::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9HealingGO
+	.4byte _._9HealingGO
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -78321,7 +78321,7 @@ _vt.8HealingB::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8HealingB
+	.4byte _._8HealingB
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -78584,7 +78584,7 @@ _vt.8HealingA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8HealingA
+	.4byte _._8HealingA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -78847,7 +78847,7 @@ _vt.10PsiCounter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10PsiCounter
+	.4byte _._10PsiCounter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79110,7 +79110,7 @@ _vt.9PsiShield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9PsiShield
+	.4byte _._9PsiShield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79373,7 +79373,7 @@ _vt.7Counter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7Counter
+	.4byte _._7Counter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79636,7 +79636,7 @@ _vt.6Shield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Shield
+	.4byte _._6Shield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79899,7 +79899,7 @@ _vt.7PkFlash::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7PkFlash
+	.4byte _._7PkFlash
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80165,7 +80165,7 @@ _vt.7LifeupG::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7LifeupG
+	.4byte _._7LifeupG
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80428,7 +80428,7 @@ _vt.9PsiMagnet::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9PsiMagnet
+	.4byte _._9PsiMagnet
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80691,7 +80691,7 @@ _vt.8PkGround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8PkGround
+	.4byte _._8PkGround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80954,7 +80954,7 @@ _vt.11PkThunderGO::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11PkThunderGO
+	.4byte _._11PkThunderGO
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -81217,7 +81217,7 @@ _vt.11PkThunderAB::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11PkThunderAB
+	.4byte _._11PkThunderAB
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -81480,7 +81480,7 @@ _vt.10DefaultPsi::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10DefaultPsi
+	.4byte _._10DefaultPsi
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
