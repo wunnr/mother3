@@ -25,10 +25,10 @@ public:
     DefaultPlayer(u16 idx, u16 id);
     virtual ~DefaultPlayer() {}
 
-    ASM_FUNC("asm/non_matching/playerImpl/nullsub_52.inc", virtual void nullsub_52());
+    virtual void nullsub_52(Unit* unit) {}
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D4B8.inc", bool onAction(Action* a) override);
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D298.inc", virtual void sub_0809D298());
-    ASM_FUNC("asm/non_matching/playerImpl/nullsub_53.inc", virtual void nullsub_53());
+    virtual void nullsub_53(Unit* unit) {}
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D264.inc", void player_3d0() override);
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D1A0.inc", virtual void sub_0809D1A0());
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D140.inc", u16 attackSfx() override);
@@ -109,12 +109,16 @@ public:
     virtual ~Claus();
 };
 
-// ---- factories ----
-
 FACTORY_INLINE(DefaultPlayer, (u16 idx, u16 id), (idx, id));
 
-ASM_FUNC("asm/non_matching/playerImpl/sub_0809BED4.inc", inline void sub_0809BED4(Base* base, Clock* clock));
-ASM_FUNC("asm/non_matching/playerImpl/sub_0809BEB4.inc", inline void sub_0809BEB4(Base* base, Clock* clock));
+// hack: should really be (DefaultPlayer*, Unit*) but callback format requires we do it like this for now
+inline void sub_0809BED4(Base* base, Clock* clock) {
+    static_cast<DefaultPlayer*>(base)->nullsub_52(reinterpret_cast<UnitTurnBegin*>(clock)->unit());
+}
+
+inline void sub_0809BEB4(Base* base, Clock* clock) {
+    static_cast<DefaultPlayer*>(base)->nullsub_53(reinterpret_cast<UnitTurnEnd*>(clock)->unit());
+}
 
 // hack: reference the callback funcs so they get emitted in the first place
 ClockData playerThing = {0xFFFF0000, sub_0809BED4};
