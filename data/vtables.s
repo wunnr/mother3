@@ -2584,7 +2584,7 @@ _vt.5Claus.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Claus
+	.4byte _._5Claus
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -2631,7 +2631,7 @@ _vt.5Claus::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Claus
+	.4byte _._5Claus
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -2985,7 +2985,7 @@ _vt.5Claus::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -2994,7 +2994,7 @@ _vt.5Claus::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -3003,7 +3003,7 @@ _vt.5Claus::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -3045,16 +3045,16 @@ _vt.5Claus::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 
 _vt.5Salsa.10UnitObject::
 	.2byte -32
@@ -3062,7 +3062,7 @@ _vt.5Salsa.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Salsa
+	.4byte _._5Salsa
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -3109,7 +3109,7 @@ _vt.5Salsa::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Salsa
+	.4byte _._5Salsa
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -3151,7 +3151,7 @@ _vt.5Salsa::
 	.4byte onAction__13DefaultPlayerP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C818
+	.4byte unit_78__5SalsaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onActionFinish__4UnitP6Action
@@ -3160,13 +3160,13 @@ _vt.5Salsa::
 	.4byte unit_88__6PlayerP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C7EC
+	.4byte unit_90__5SalsaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onActionReceive__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C61C
+	.4byte unit_a0__5SalsaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
@@ -3397,7 +3397,7 @@ _vt.5Salsa::
 	.4byte sub_0807C1E4
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C604
+	.4byte player_308__5Salsa
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807B168
@@ -3463,7 +3463,7 @@ _vt.5Salsa::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -3472,7 +3472,7 @@ _vt.5Salsa::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -3481,7 +3481,7 @@ _vt.5Salsa::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -3523,19 +3523,19 @@ _vt.5Salsa::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C840
+	.4byte initSkills__5Salsa
 
 _vt.5Boney.10UnitObject::
 	.2byte -32
@@ -3543,7 +3543,7 @@ _vt.5Boney.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Boney
+	.4byte _._5Boney
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -3590,7 +3590,7 @@ _vt.5Boney::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Boney
+	.4byte _._5Boney
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -3944,7 +3944,7 @@ _vt.5Boney::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -3953,7 +3953,7 @@ _vt.5Boney::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -3962,7 +3962,7 @@ _vt.5Boney::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -4004,19 +4004,19 @@ _vt.5Boney::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C8B4
+	.4byte initSkills__5Boney
 
 _vt.6Duster.10UnitObject::
 	.2byte -32
@@ -4024,7 +4024,7 @@ _vt.6Duster.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__6Duster
+	.4byte _._6Duster
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -4071,7 +4071,7 @@ _vt.6Duster::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Duster
+	.4byte _._6Duster
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -4356,7 +4356,7 @@ _vt.6Duster::
 	.4byte sub_0807AFC4
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C8EC
+	.4byte player_300__6Duster
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_31
@@ -4425,7 +4425,7 @@ _vt.6Duster::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -4434,7 +4434,7 @@ _vt.6Duster::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -4443,7 +4443,7 @@ _vt.6Duster::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -4485,19 +4485,19 @@ _vt.6Duster::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C974
+	.4byte initSkills__6Duster
 
 _vt.8Kumatora.10UnitObject::
 	.2byte -32
@@ -4505,7 +4505,7 @@ _vt.8Kumatora.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__8Kumatora
+	.4byte _._8Kumatora
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -4552,7 +4552,7 @@ _vt.8Kumatora::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8Kumatora
+	.4byte _._8Kumatora
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -4906,7 +4906,7 @@ _vt.8Kumatora::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -4915,7 +4915,7 @@ _vt.8Kumatora::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -4924,7 +4924,7 @@ _vt.8Kumatora::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -4963,22 +4963,22 @@ _vt.8Kumatora::
 	.4byte sub_0807C5F8
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CAD4
+	.4byte player_450__8Kumatora
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CBD0
+	.4byte sub_0809CBD0__8Kumatora
 
 _vt.5Lucas.10UnitObject::
 	.2byte -32
@@ -4986,7 +4986,7 @@ _vt.5Lucas.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Lucas
+	.4byte _._5Lucas
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -5033,7 +5033,7 @@ _vt.5Lucas::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Lucas
+	.4byte _._5Lucas
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -5387,7 +5387,7 @@ _vt.5Lucas::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -5396,7 +5396,7 @@ _vt.5Lucas::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -5405,7 +5405,7 @@ _vt.5Lucas::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -5444,25 +5444,25 @@ _vt.5Lucas::
 	.4byte sub_0807C5F8
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CD6C
+	.4byte player_450__5Lucas
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CF8C
+	.4byte initSkills__5Lucas
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CE68
+	.4byte sub_0809CE68__5Lucas
 
 _vt.5Flint.10UnitObject::
 	.2byte -32
@@ -5470,7 +5470,7 @@ _vt.5Flint.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Flint
+	.4byte _._5Flint
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -5517,7 +5517,7 @@ _vt.5Flint::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Flint
+	.4byte _._5Flint
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -5871,7 +5871,7 @@ _vt.5Flint::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -5880,7 +5880,7 @@ _vt.5Flint::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -5889,7 +5889,7 @@ _vt.5Flint::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -5931,19 +5931,19 @@ _vt.5Flint::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D004
+	.4byte initSkills__5Flint
 
 _vt.13DefaultPlayer.10UnitObject::
 	.2byte -32
@@ -5951,7 +5951,7 @@ _vt.13DefaultPlayer.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__13DefaultPlayer
+	.4byte _._13DefaultPlayer
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -5998,7 +5998,7 @@ _vt.13DefaultPlayer::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13DefaultPlayer
+	.4byte _._13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -6352,7 +6352,7 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -6361,7 +6361,7 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -6370,7 +6370,7 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -6412,16 +6412,16 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 
 vt_09F490E8::
 	.2byte 0
@@ -95361,7 +95361,7 @@ _vt.6Player::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -95379,7 +95379,7 @@ _vt.6Player::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C

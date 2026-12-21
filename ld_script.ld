@@ -35,6 +35,8 @@ SECTIONS
         build/mother3/src/battle/system.o(.text);
         build/mother3/src/battle/battle.o(.text);
         build/mother3/src/battle/guest_misc.o(.text);
+        build/mother3/src/battle/playerFactory.o(.text);
+        build/mother3/src/battle/guest_misc2.o(.text);
         build/mother3/src/battle/guest.o(.text);
         build/mother3/src/battle/guestFactory.o(.text);
         build/mother3/src/battle/guestSkillFactory.o(.text);
@@ -132,7 +134,7 @@ SECTIONS
         *.o(.gnu.linkonce.t._._5Event);
         build/mother3/src/battle/battle.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/battleImpl.o(.text);
-        build/mother3/src/linkonce/playerImpl.o(.text);
+        build/mother3/src/battle/playerFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/linkonce/playerskillImpl.o(.text);
         build/mother3/src/battle/guest.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/guestFactory.o(.gnu.linkonce.t.*);

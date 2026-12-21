@@ -129,15 +129,15 @@ gUnknown_080F4598:
 gUnknown_080F4C28:
     .incbin "baserom.gba", 0x000F4C28, 0x6A0
 
-    .global gUnknown_080F52C8
-gUnknown_080F52C8:
+    .global callback_unitturnbegin_DefaultPlayer
+callback_unitturnbegin_DefaultPlayer:
     .4byte 0xFFFF0000
-    .4byte sub_0809BED4+1
+    .4byte sub_0809BED4__FP4BaseP5Clock+1
 
-    .global gUnknown_080F52D0
-gUnknown_080F52D0:
+    .global callback_unitturnend_DefaultPlayer
+callback_unitturnend_DefaultPlayer:
     .4byte 0xFFFF0000
-    .4byte sub_0809BEB4+1
+    .4byte sub_0809BEB4__FP4BaseP5Clock+1
 
     .global gUnknown_080F52D8
 gUnknown_080F52D8:
