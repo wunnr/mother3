@@ -3045,13 +3045,13 @@ _vt.5Claus::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -3523,13 +3523,13 @@ _vt.5Salsa::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -4004,13 +4004,13 @@ _vt.5Boney::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -4485,13 +4485,13 @@ _vt.6Duster::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -4966,13 +4966,13 @@ _vt.8Kumatora::
 	.4byte player_450__8Kumatora
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -5447,13 +5447,13 @@ _vt.5Lucas::
 	.4byte player_450__5Lucas
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -5931,13 +5931,13 @@ _vt.5Flint::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -6412,13 +6412,13 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52__13DefaultPlayer
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53__13DefaultPlayer
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809D1A0__13DefaultPlayer
@@ -70232,7 +70232,7 @@ _vt.11StatusNoExp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusNoExp
+	.4byte _._11StatusNoExp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70357,7 +70357,7 @@ _vt.12StatusSmelly::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusSmelly
+	.4byte _._12StatusSmelly
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70482,7 +70482,7 @@ _vt.13StatusStrange::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusStrange
+	.4byte _._13StatusStrange
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70607,7 +70607,7 @@ _vt.20StatusMonkeyDanceIQ2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceIQ2
+	.4byte _._20StatusMonkeyDanceIQ2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70772,7 +70772,7 @@ _vt.20StatusMonkeyDanceIQ2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -70783,7 +70783,7 @@ _vt.20StatusMonkeyDanceSP2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceSP2
+	.4byte _._20StatusMonkeyDanceSP2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70948,7 +70948,7 @@ _vt.20StatusMonkeyDanceSP2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -70959,7 +70959,7 @@ _vt.21StatusMonkeyDanceDef2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21StatusMonkeyDanceDef2
+	.4byte _._21StatusMonkeyDanceDef2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71124,7 +71124,7 @@ _vt.21StatusMonkeyDanceDef2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71135,7 +71135,7 @@ _vt.21StatusMonkeyDanceOff2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21StatusMonkeyDanceOff2
+	.4byte _._21StatusMonkeyDanceOff2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71300,7 +71300,7 @@ _vt.21StatusMonkeyDanceOff2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71311,7 +71311,7 @@ _vt.19StatusMonkeyDanceIQ::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusMonkeyDanceIQ
+	.4byte _._19StatusMonkeyDanceIQ
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71476,7 +71476,7 @@ _vt.19StatusMonkeyDanceIQ::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71487,7 +71487,7 @@ _vt.19StatusMonkeyDanceSP::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusMonkeyDanceSP
+	.4byte _._19StatusMonkeyDanceSP
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71652,7 +71652,7 @@ _vt.19StatusMonkeyDanceSP::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71663,7 +71663,7 @@ _vt.20StatusMonkeyDanceDef::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceDef
+	.4byte _._20StatusMonkeyDanceDef
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71828,7 +71828,7 @@ _vt.20StatusMonkeyDanceDef::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71839,7 +71839,7 @@ _vt.20StatusMonkeyDanceOff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceOff
+	.4byte _._20StatusMonkeyDanceOff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72004,7 +72004,7 @@ _vt.20StatusMonkeyDanceOff::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72015,7 +72015,7 @@ _vt.16StatusParamsDown::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusParamsDown
+	.4byte _._16StatusParamsDown
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72180,7 +72180,7 @@ _vt.16StatusParamsDown::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72191,7 +72191,7 @@ _vt.14StatusParamsUp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusParamsUp
+	.4byte _._14StatusParamsUp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72356,7 +72356,7 @@ _vt.14StatusParamsUp::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72367,7 +72367,7 @@ _vt.17StatusDefUpStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusDefUpStrong
+	.4byte _._17StatusDefUpStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72532,7 +72532,7 @@ _vt.17StatusDefUpStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72543,7 +72543,7 @@ _vt.14StatusDefUpMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusDefUpMid
+	.4byte _._14StatusDefUpMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72708,7 +72708,7 @@ _vt.14StatusDefUpMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72719,7 +72719,7 @@ _vt.15StatusDefUpWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusDefUpWeak
+	.4byte _._15StatusDefUpWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72884,7 +72884,7 @@ _vt.15StatusDefUpWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72895,7 +72895,7 @@ _vt.17StatusOffUpStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusOffUpStrong
+	.4byte _._17StatusOffUpStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73060,7 +73060,7 @@ _vt.17StatusOffUpStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73071,7 +73071,7 @@ _vt.14StatusOffUpMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusOffUpMid
+	.4byte _._14StatusOffUpMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73236,7 +73236,7 @@ _vt.14StatusOffUpMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73247,7 +73247,7 @@ _vt.15StatusOffUpWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusOffUpWeak
+	.4byte _._15StatusOffUpWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73412,7 +73412,7 @@ _vt.15StatusOffUpWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73423,7 +73423,7 @@ _vt.19StatusDefDownStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusDefDownStrong
+	.4byte _._19StatusDefDownStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73588,7 +73588,7 @@ _vt.19StatusDefDownStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73599,7 +73599,7 @@ _vt.16StatusDefDownMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusDefDownMid
+	.4byte _._16StatusDefDownMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73764,7 +73764,7 @@ _vt.16StatusDefDownMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73775,7 +73775,7 @@ _vt.17StatusDefDownWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusDefDownWeak
+	.4byte _._17StatusDefDownWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73940,7 +73940,7 @@ _vt.17StatusDefDownWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73951,7 +73951,7 @@ _vt.19StatusOffDownStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusOffDownStrong
+	.4byte _._19StatusOffDownStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74116,7 +74116,7 @@ _vt.19StatusOffDownStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74127,7 +74127,7 @@ _vt.16StatusOffDownMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusOffDownMid
+	.4byte _._16StatusOffDownMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74292,7 +74292,7 @@ _vt.16StatusOffDownMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74303,7 +74303,7 @@ _vt.17StatusOffDownWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusOffDownWeak
+	.4byte _._17StatusOffDownWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74468,7 +74468,7 @@ _vt.17StatusOffDownWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74479,7 +74479,7 @@ _vt.12StatusDefend::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusDefend
+	.4byte _._12StatusDefend
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74644,7 +74644,7 @@ _vt.12StatusDefend::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74655,7 +74655,7 @@ _vt.11StatusFleas::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusFleas
+	.4byte _._11StatusFleas
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74820,7 +74820,7 @@ _vt.11StatusFleas::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74831,7 +74831,7 @@ _vt.12StatusCrying::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusCrying
+	.4byte _._12StatusCrying
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74996,7 +74996,7 @@ _vt.12StatusCrying::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -75007,7 +75007,7 @@ _vt.14StatusParamMod::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusParamMod
+	.4byte _._14StatusParamMod
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75172,7 +75172,7 @@ _vt.14StatusParamMod::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -75183,7 +75183,7 @@ _vt.18StatusNoBackSprite::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18StatusNoBackSprite
+	.4byte _._18StatusNoBackSprite
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75308,7 +75308,7 @@ _vt.13StatusStapled::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusStapled
+	.4byte _._13StatusStapled
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75433,7 +75433,7 @@ _vt.10StatusFell::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10StatusFell
+	.4byte _._10StatusFell
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75558,7 +75558,7 @@ _vt.10StatusDCMC::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10StatusDCMC
+	.4byte _._10StatusDCMC
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75683,7 +75683,7 @@ _vt.11StatusDance::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusDance
+	.4byte _._11StatusDance
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75808,7 +75808,7 @@ _vt.14StatusLaughing::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusLaughing
+	.4byte _._14StatusLaughing
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75933,7 +75933,7 @@ _vt.16StatusApologetic::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusApologetic
+	.4byte _._16StatusApologetic
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76058,7 +76058,7 @@ _vt.12StatusFrozen::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusFrozen
+	.4byte _._12StatusFrozen
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76183,7 +76183,7 @@ _vt.14StatusNauseous::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusNauseous
+	.4byte _._14StatusNauseous
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76308,7 +76308,7 @@ _vt.15StatusForgetful::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusForgetful
+	.4byte _._15StatusForgetful
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76433,7 +76433,7 @@ _vt.11StatusSleep::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusSleep
+	.4byte _._11StatusSleep
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76558,7 +76558,7 @@ _vt.10StatusNumb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10StatusNumb
+	.4byte _._10StatusNumb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76683,7 +76683,7 @@ _vt.13StatusRefresh::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusRefresh
+	.4byte _._13StatusRefresh
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76808,7 +76808,7 @@ _vt.12StatusEndure::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusEndure
+	.4byte _._12StatusEndure
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76933,7 +76933,7 @@ _vt.14StatusTimeBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusTimeBomb
+	.4byte _._14StatusTimeBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77058,7 +77058,7 @@ _vt.16StatusPsiCounter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusPsiCounter
+	.4byte _._16StatusPsiCounter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77183,7 +77183,7 @@ _vt.15StatusPsiShield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusPsiShield
+	.4byte _._15StatusPsiShield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77308,7 +77308,7 @@ _vt.18StatusElectrocuted::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18StatusElectrocuted
+	.4byte _._18StatusElectrocuted
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77433,7 +77433,7 @@ _vt.13StatusCounter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusCounter
+	.4byte _._13StatusCounter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77558,7 +77558,7 @@ _vt.12StatusShield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusShield
+	.4byte _._12StatusShield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77683,7 +77683,7 @@ _vt.12StatusOnFire::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusOnFire
+	.4byte _._12StatusOnFire
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77808,7 +77808,7 @@ _vt.12StatusPoison::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusPoison
+	.4byte _._12StatusPoison
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77933,7 +77933,7 @@ _vt.13DefaultStatus::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13DefaultStatus
+	.4byte _._13DefaultStatus
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base

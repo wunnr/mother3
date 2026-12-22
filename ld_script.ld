@@ -141,7 +141,7 @@ SECTIONS
         build/mother3/src/battle/guestSkillFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/monsterFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/monsterSkillFactory.o(.gnu.linkonce.t.*);
-        build/mother3/src/linkonce/statusImpl.o(.text);
+        build/mother3/src/battle/statusFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/psiFactory.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/goods.o(.gnu.linkonce.t.*);
         build/mother3/src/battle/goodsFactory.o(.gnu.linkonce.t.*);
